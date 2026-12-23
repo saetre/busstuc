@@ -570,6 +570,7 @@ hpl(108957,stokksletta,stokksletta,'Stokksletta').
 hpl(108958,stokksletta,stokksletta,'Stokksletta').
 hpl(109005,kolstaddalen,kolstaddalen,'Kolstaddalen').
 hpl(109006,okstadøy,okstadøy,'Okstadøy').
+hpl(109120,asbjørnsens_gate,asbjørnsens_gate,'Asbjørnsens gate').
 hpl(109121,vesterdalen,vesterdalen,'Vesterdalen').
 hpl(109122,vesterdalen,vesterdalen,'Vesterdalen').
 hpl(109125,smedmyra,smedmyra,'Smedmyra').
@@ -796,8 +797,13 @@ hpl(112115,skeifeltet,skeifeltet,'Skeifeltet').
 hpl(112116,skeifeltet,skeifeltet,'Skeifeltet').
 hpl(112118,ødegård,ødegård,'Ødegård').
 hpl(112134,trøåsen_snuplass,trøåsen_snuplass,'Trøåsen snuplass').
+hpl(112142,askjemsveien,askjemsveien,'Askjemsveien').
 hpl(112150,bråaunet,bråaunet,'Bråaunet').
 hpl(112151,ringvålvegen_621,ringvålvegen_621,'Ringvålvegen 621').
+hpl(112209,aasan,aasan,'Aasan').
+hpl(112210,aasan,aasan,'Aasan').
+hpl(112211,bradden,bradden,'Bradden').
+hpl(112212,ler,ler,'Ler').
 hpl(116006,moan,moan,'Moan').
 hpl(116007,langlia,langlia,'Langlia').
 hpl(116008,rindal,rindal,'Rindal').
@@ -847,7 +853,6 @@ hpl(67243,ytre_fjærli,ytre_fjærli,'Ytre Fjærli').
 hpl(67287,hennset_ferjekai,hennset_ferjekai,'Hennset ferjekai').
 hpl(67297,hermundsli,hermundsli,'Hermundsli').
 hpl(67338,sæter,sæter,'Sæter').
-hpl(67446,landsem,landsem,'Landsem').
 hpl(67447,landsem,landsem,'Landsem').
 hpl(67475,langlia,langlia,'Langlia').
 hpl(67579,taknes,taknes,'Taknes').
@@ -898,6 +903,7 @@ hpl(70023,blekken,blekken,'Blekken').
 hpl(70079,nessaøra,nessaøra,'Nessaøra').
 hpl(70085,bolmsvollan,bolmsvollan,'Bolmsvollan').
 hpl(70087,bolmsvollan,bolmsvollan,'Bolmsvollan').
+hpl(70118,bolme,bolme,'Bolme').
 hpl(70119,bolme,bolme,'Bolme').
 hpl(70144,nordbu,nordbu,'Nordbu').
 hpl(70216,nordlikrysset,nordlikrysset,'Nordlikrysset').
@@ -928,8 +934,6 @@ hpl(71142,plassen,plassen,'Plassen').
 hpl(71143,plassen,plassen,'Plassen').
 hpl(71145,tilset,tilset,'Tilset').
 hpl(71146,tilset,tilset,'Tilset').
-hpl(71147,sluppenvegen_9,sluppenvegen_9,'Sluppenvegen 9').
-hpl(71148,sluppenvegen_8,sluppenvegen_8,'Sluppenvegen 8').
 hpl(71149,helgbustadkrysset,helgbustadkrysset,'Helgbustadkrysset').
 hpl(71151,titran,titran,'Titran').
 hpl(71152,titran,titran,'Titran').

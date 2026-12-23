@@ -1,5 +1,6 @@
 /* -*- Mode:Prolog; coding:utf-8; -*- */
 composite_stat(aakvik,[],aakvik).
+composite_stat(aasan,[],aasan).
 composite_stat(abelvær,[],abelvær).
 composite_stat(abelvær,[hurtigbåtkai],abelvær_hurtigbåtkai).
 composite_stat(abelvær,[skole],abelvær_skole).
@@ -85,8 +86,16 @@ composite_stat(asbjørn,[øverås, street],asbjørn_øverås_veg). % generated 2
 composite_stat(asbjørn,[øverås, veg],asbjørn_øverås_veg).
 composite_stat(asbjørn,[øverås_street],asbjørn_øverås_veg). % generated 2.1
 composite_stat(asbjørn,[øveråsveg],asbjørn_øverås_veg). % generated 2.0
+composite_stat(asbjørnsens,[gate],asbjørnsens_gate).
+composite_stat(asbjørnsens,[street],asbjørnsens_gate). % generated 1.2
+composite_stat(asbjørnsens_street,[],asbjørnsens_gate). % generated 1.1
+composite_stat(asbjørnsensgate,[],asbjørnsens_gate). % generated 1.0
 composite_stat(asbjørnslettet,[],asbjørnslettet).
 composite_stat(askeladdvegen,[],askeladdvegen).
+composite_stat(askjem,[street],askjemsveien). % generated 4.1
+composite_stat(askjem,[veien],askjemsveien). % generated 4.0
+composite_stat(askjem_street,[],askjemsveien). % generated 4.2
+composite_stat(askjemsveien,[],askjemsveien).
 composite_stat(asklund,[],asklund).
 composite_stat(asmundvåg,[],asmundvåg).
 composite_stat(asp,[],asp).
@@ -349,6 +358,7 @@ composite_stat(botnet,[],botnet).
 composite_stat(botngård,[],botngård).
 composite_stat(botngård,[skole, fosen, vgs],botngård_skole_fosen_vgs).
 composite_stat(botnlia,[],botnlia).
+composite_stat(bradden,[],bradden).
 composite_stat(brages,[street],brages_veg). % generated 1.2
 composite_stat(brages,[veg],brages_veg).
 composite_stat(brages_street,[],brages_veg). % generated 1.1
@@ -3714,8 +3724,6 @@ composite_stat(slettvolvegen,[],slettvolvegen).
 composite_stat(slottet,[],slottet).
 composite_stat(slungårdsaga,[],slungårdsaga).
 composite_stat(sluppen,[],sluppen).
-composite_stat(sluppenvegen,[8],sluppenvegen_8).
-composite_stat(sluppenvegen,[9],sluppenvegen_9).
 composite_stat(slupphaugen,[],slupphaugen).
 composite_stat(slåttsve,[],slåttsve).
 composite_stat(slættbakken,[],slættbakken).
