@@ -28934,180 +28934,180 @@ passes4(13339, 74670, dypfest_ferjekai, 3, 35, 35).
 passes4(13350, 75650, garten_ferjekai, 2, 999, 0).
 passes4(13350, 74345, storfosna_ferjekai, 3, 20, 20).
 
-passes4(13382, 74345, storfosna_ferjekai, 2, 999, 0).
-passes4(13382, 75650, garten_ferjekai, 3, 20, 20).
+passes4(13381, 74345, storfosna_ferjekai, 2, 999, 0).
+passes4(13381, 75650, garten_ferjekai, 3, 20, 20).
 
-passes4(13430, 71579, hommelvik_stasjon, 2, 999, 0).
-passes4(13430, 72139, isdammen, 3, 2, 2).
-passes4(13430, 103153, storbergveien, 4, 3, 3).
-passes4(13430, 103147, modalen, 5, 3, 3).
-passes4(13430, 103149, grindbakken, 6, 4, 4).
-passes4(13430, 103156, buås, 7, 5, 5).
-passes4(13430, 72517, halla, 8, 6, 6).
-passes4(13430, 103158, fosslidalen, 9, 7, 7).
-passes4(13430, 103160, fossen_gård, 10, 7, 7).
-passes4(13430, 103152, fossmo, 11, 8, 8).
-passes4(13430, 74802, bakken, 12, 9, 9).
-passes4(13430, 103581, bakken_snuplass, 13, 10, 10).
-passes4(13430, 74009, karlstad, 14, 13, 13).
-passes4(13430, 103162, hallvardsplassen, 15, 17, 17).
-passes4(13430, 73837, sneisen, 16, 20, 20).
+passes4(13428, 71579, hommelvik_stasjon, 2, 999, 0).
+passes4(13428, 72139, isdammen, 3, 2, 2).
+passes4(13428, 103153, storbergveien, 4, 3, 3).
+passes4(13428, 103147, modalen, 5, 3, 3).
+passes4(13428, 103149, grindbakken, 6, 4, 4).
+passes4(13428, 103156, buås, 7, 5, 5).
+passes4(13428, 72517, halla, 8, 6, 6).
+passes4(13428, 103158, fosslidalen, 9, 7, 7).
+passes4(13428, 103160, fossen_gård, 10, 7, 7).
+passes4(13428, 103152, fossmo, 11, 8, 8).
+passes4(13428, 74802, bakken, 12, 9, 9).
+passes4(13428, 103581, bakken_snuplass, 13, 10, 10).
+passes4(13428, 74009, karlstad, 14, 13, 13).
+passes4(13428, 103162, hallvardsplassen, 15, 17, 17).
+passes4(13428, 73837, sneisen, 16, 20, 20).
 
-passes4(13431, 73836, sneisen, 2, 999, 0).
-passes4(13431, 103146, hallvardsplassen, 3, 2, 2).
-passes4(13431, 103161, verket, 4, 4, 4).
-passes4(13431, 74008, karlstad, 5, 5, 5).
-passes4(13431, 103581, bakken_snuplass, 6, 8, 8).
-passes4(13431, 74801, bakken, 7, 9, 9).
-passes4(13431, 103151, fossmo, 8, 10, 10).
-passes4(13431, 103159, fossen_gård, 9, 11, 11).
-passes4(13431, 103157, fosslidalen, 10, 12, 12).
-passes4(13431, 72515, halla, 11, 13, 13).
-passes4(13431, 103155, buås, 12, 14, 14).
-passes4(13431, 103150, grindbakken, 13, 15, 15).
-passes4(13431, 103148, modalen, 14, 15, 15).
-passes4(13431, 103154, storbergveien, 15, 16, 16).
-passes4(13431, 72140, isdammen, 16, 16, 16).
-passes4(13431, 71578, hommelvik_stasjon, 17, 19, 19).
+passes4(13429, 73836, sneisen, 2, 999, 0).
+passes4(13429, 103146, hallvardsplassen, 3, 2, 2).
+passes4(13429, 103161, verket, 4, 4, 4).
+passes4(13429, 74008, karlstad, 5, 5, 5).
+passes4(13429, 103581, bakken_snuplass, 6, 8, 8).
+passes4(13429, 74801, bakken, 7, 9, 9).
+passes4(13429, 103151, fossmo, 8, 10, 10).
+passes4(13429, 103159, fossen_gård, 9, 11, 11).
+passes4(13429, 103157, fosslidalen, 10, 12, 12).
+passes4(13429, 72515, halla, 11, 13, 13).
+passes4(13429, 103155, buås, 12, 14, 14).
+passes4(13429, 103150, grindbakken, 13, 15, 15).
+passes4(13429, 103148, modalen, 14, 15, 15).
+passes4(13429, 103154, storbergveien, 15, 16, 16).
+passes4(13429, 72140, isdammen, 16, 16, 16).
+passes4(13429, 71578, hommelvik_stasjon, 17, 19, 19).
 
-passes4(13432, 75650, garten_ferjekai, 2, 999, 0).
-passes4(13432, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13432, 73364, leksa_ferjekai, 4, 50, 50).
-passes4(13432, 72607, værnes_ferjekai, 5, 75, 75).
+passes4(13430, 75650, garten_ferjekai, 2, 999, 0).
+passes4(13430, 74345, storfosna_ferjekai, 3, 20, 20).
+passes4(13430, 73364, leksa_ferjekai, 4, 50, 50).
+passes4(13430, 72607, værnes_ferjekai, 5, 75, 75).
 
-passes4(13433, 75650, garten_ferjekai, 2, 999, 0).
-passes4(13433, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13433, 73364, leksa_ferjekai, 4, 60, 60).
-passes4(13433, 72607, værnes_ferjekai, 5, 90, 90).
+passes4(13431, 75650, garten_ferjekai, 2, 999, 0).
+passes4(13431, 74345, storfosna_ferjekai, 3, 20, 20).
+passes4(13431, 73364, leksa_ferjekai, 4, 60, 60).
+passes4(13431, 72607, værnes_ferjekai, 5, 90, 90).
+
+passes4(13432, 73364, leksa_ferjekai, 2, 999, 0).
+passes4(13432, 72607, værnes_ferjekai, 3, 25, 25).
 
 passes4(13434, 73364, leksa_ferjekai, 2, 999, 0).
-passes4(13434, 72607, værnes_ferjekai, 3, 25, 25).
+passes4(13434, 72607, værnes_ferjekai, 3, 30, 30).
 
-passes4(13436, 73364, leksa_ferjekai, 2, 999, 0).
-passes4(13436, 72607, værnes_ferjekai, 3, 30, 30).
+passes4(13436, 75650, garten_ferjekai, 2, 999, 0).
+passes4(13436, 74345, storfosna_ferjekai, 3, 20, 20).
+passes4(13436, 72607, værnes_ferjekai, 4, 60, 60).
+
+passes4(13437, 75650, garten_ferjekai, 2, 999, 0).
+passes4(13437, 74345, storfosna_ferjekai, 3, 20, 20).
+passes4(13437, 73364, leksa_ferjekai, 4, 55, 55).
+passes4(13437, 72607, værnes_ferjekai, 5, 80, 80).
 
 passes4(13438, 75650, garten_ferjekai, 2, 999, 0).
 passes4(13438, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13438, 72607, værnes_ferjekai, 4, 60, 60).
+passes4(13438, 73364, leksa_ferjekai, 4, 55, 55).
+passes4(13438, 72607, værnes_ferjekai, 5, 90, 90).
 
-passes4(13439, 75650, garten_ferjekai, 2, 999, 0).
-passes4(13439, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13439, 73364, leksa_ferjekai, 4, 55, 55).
-passes4(13439, 72607, værnes_ferjekai, 5, 80, 80).
+passes4(13441, 75650, garten_ferjekai, 2, 999, 0).
+passes4(13441, 74345, storfosna_ferjekai, 3, 20, 20).
+passes4(13441, 73364, leksa_ferjekai, 4, 50, 50).
+passes4(13441, 72607, værnes_ferjekai, 5, 85, 85).
 
-passes4(13440, 75650, garten_ferjekai, 2, 999, 0).
-passes4(13440, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13440, 73364, leksa_ferjekai, 4, 55, 55).
-passes4(13440, 72607, værnes_ferjekai, 5, 90, 90).
+passes4(13442, 72607, værnes_ferjekai, 2, 999, 0).
+passes4(13442, 73364, leksa_ferjekai, 3, 25, 25).
+passes4(13442, 75650, garten_ferjekai, 4, 60, 60).
 
-passes4(13443, 75650, garten_ferjekai, 2, 999, 0).
-passes4(13443, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13443, 73364, leksa_ferjekai, 4, 50, 50).
-passes4(13443, 72607, værnes_ferjekai, 5, 85, 85).
-
-passes4(13444, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13444, 73364, leksa_ferjekai, 3, 25, 25).
-passes4(13444, 75650, garten_ferjekai, 4, 60, 60).
+passes4(13443, 72607, værnes_ferjekai, 2, 999, 0).
+passes4(13443, 73364, leksa_ferjekai, 3, 25, 25).
 
 passes4(13445, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13445, 73364, leksa_ferjekai, 3, 25, 25).
+passes4(13445, 73364, leksa_ferjekai, 3, 30, 30).
+passes4(13445, 74345, storfosna_ferjekai, 4, 65, 65).
+passes4(13445, 75650, garten_ferjekai, 5, 90, 90).
+
+passes4(13446, 72607, værnes_ferjekai, 2, 999, 0).
+passes4(13446, 73364, leksa_ferjekai, 3, 25, 25).
+passes4(13446, 74345, storfosna_ferjekai, 4, 70, 70).
+passes4(13446, 75650, garten_ferjekai, 5, 90, 90).
 
 passes4(13447, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13447, 73364, leksa_ferjekai, 3, 30, 30).
-passes4(13447, 74345, storfosna_ferjekai, 4, 65, 65).
-passes4(13447, 75650, garten_ferjekai, 5, 90, 90).
+passes4(13447, 74345, storfosna_ferjekai, 3, 40, 40).
+passes4(13447, 75650, garten_ferjekai, 4, 60, 60).
 
 passes4(13448, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13448, 73364, leksa_ferjekai, 3, 25, 25).
-passes4(13448, 74345, storfosna_ferjekai, 4, 70, 70).
-passes4(13448, 75650, garten_ferjekai, 5, 90, 90).
+passes4(13448, 73364, leksa_ferjekai, 3, 30, 30).
 
-passes4(13449, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13449, 74345, storfosna_ferjekai, 3, 40, 40).
-passes4(13449, 75650, garten_ferjekai, 4, 60, 60).
+passes4(13455, 72607, værnes_ferjekai, 2, 999, 0).
+passes4(13455, 74345, storfosna_ferjekai, 3, 40, 55).
+passes4(13455, 75650, garten_ferjekai, 4, 75, 75).
 
-passes4(13450, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13450, 73364, leksa_ferjekai, 3, 30, 30).
+passes4(13461, 75650, garten_ferjekai, 2, 999, 0).
+passes4(13461, 74345, storfosna_ferjekai, 3, 20, 20).
+passes4(13461, 73364, leksa_ferjekai, 4, 60, 60).
+passes4(13461, 72607, værnes_ferjekai, 5, 85, 85).
 
-passes4(13457, 72607, værnes_ferjekai, 2, 999, 0).
-passes4(13457, 74345, storfosna_ferjekai, 3, 40, 55).
-passes4(13457, 75650, garten_ferjekai, 4, 75, 75).
+passes4(13464, 71578, hommelvik_stasjon, 2, 999, 0).
+passes4(13464, 71586, hommelvik_ungdomsskole, 3, 1, 1).
+passes4(13464, 72847, havneveien, 4, 3, 3).
+passes4(13464, 72637, sveberg_handelspark, 5, 10, 10).
+passes4(13464, 75190, bjørnmyra, 6, 12, 12).
+passes4(13464, 73383, svebergsvegen, 7, 13, 13).
+passes4(13464, 73372, sveberghallen, 8, 15, 15).
+passes4(13464, 73377, svebergkrysset, 9, 16, 16).
+passes4(13464, 109165, vikhammerdalen, 10, 24, 24).
+passes4(13464, 72241, vikhammer_3, 11, 25, 25).
+passes4(13464, 72253, vikhammerløkka, 12, 26, 26).
 
-passes4(13463, 75650, garten_ferjekai, 2, 999, 0).
-passes4(13463, 74345, storfosna_ferjekai, 3, 20, 20).
-passes4(13463, 73364, leksa_ferjekai, 4, 60, 60).
-passes4(13463, 72607, værnes_ferjekai, 5, 85, 85).
+passes4(13468, 72254, vikhammerløkka, 2, 999, 0).
+passes4(13468, 73361, vikhammerdalen, 3, 1, 1).
+passes4(13468, 72637, sveberg_handelspark, 4, 9, 9).
+passes4(13468, 75190, bjørnmyra, 5, 11, 11).
+passes4(13468, 73383, svebergsvegen, 6, 12, 12).
+passes4(13468, 73372, sveberghallen, 7, 14, 14).
 
-passes4(13466, 71578, hommelvik_stasjon, 2, 999, 0).
-passes4(13466, 71586, hommelvik_ungdomsskole, 3, 1, 1).
-passes4(13466, 72847, havneveien, 4, 3, 3).
-passes4(13466, 72637, sveberg_handelspark, 5, 10, 10).
-passes4(13466, 75190, bjørnmyra, 6, 12, 12).
-passes4(13466, 73383, svebergsvegen, 7, 13, 13).
-passes4(13466, 73372, sveberghallen, 8, 15, 15).
-passes4(13466, 73377, svebergkrysset, 9, 16, 16).
-passes4(13466, 109165, vikhammerdalen, 10, 24, 24).
-passes4(13466, 72241, vikhammer_3, 11, 25, 25).
-passes4(13466, 72253, vikhammerløkka, 12, 26, 26).
+passes4(13471, 75196, bjørnmyra_rundkjøring, 2, 999, 0).
+passes4(13471, 75190, bjørnmyra, 3, 0, 0).
+passes4(13471, 73383, svebergsvegen, 4, 1, 1).
+passes4(13471, 73372, sveberghallen, 5, 2, 2).
+passes4(13471, 73366, sveberg_skole, 6, 3, 3).
+passes4(13471, 109165, vikhammerdalen, 7, 11, 11).
+passes4(13471, 72241, vikhammer_3, 8, 12, 12).
+passes4(13471, 72253, vikhammerløkka, 9, 13, 13).
 
-passes4(13470, 72254, vikhammerløkka, 2, 999, 0).
-passes4(13470, 73361, vikhammerdalen, 3, 1, 1).
-passes4(13470, 72637, sveberg_handelspark, 4, 9, 9).
-passes4(13470, 75190, bjørnmyra, 5, 11, 11).
-passes4(13470, 73383, svebergsvegen, 6, 12, 12).
-passes4(13470, 73372, sveberghallen, 7, 14, 14).
+passes4(13472, 71578, hommelvik_stasjon, 2, 999, 0).
+passes4(13472, 71586, hommelvik_ungdomsskole, 3, 1, 1).
+passes4(13472, 71571, hommelvik_skole, 4, 2, 2).
+passes4(13472, 71565, hommelvik_sjøside, 5, 4, 4).
+passes4(13472, 73813, smeplassen, 6, 5, 5).
+passes4(13472, 72637, sveberg_handelspark, 7, 12, 12).
+passes4(13472, 75190, bjørnmyra, 8, 13, 13).
+passes4(13472, 73383, svebergsvegen, 9, 14, 14).
+passes4(13472, 73372, sveberghallen, 10, 16, 16).
+passes4(13472, 73377, svebergkrysset, 11, 17, 17).
+passes4(13472, 109165, vikhammerdalen, 12, 25, 25).
+passes4(13472, 72241, vikhammer_3, 13, 26, 26).
+passes4(13472, 72253, vikhammerløkka, 14, 27, 27).
 
-passes4(13473, 75196, bjørnmyra_rundkjøring, 2, 999, 0).
-passes4(13473, 75190, bjørnmyra, 3, 0, 0).
-passes4(13473, 73383, svebergsvegen, 4, 1, 1).
-passes4(13473, 73372, sveberghallen, 5, 2, 2).
-passes4(13473, 73366, sveberg_skole, 6, 3, 3).
-passes4(13473, 109165, vikhammerdalen, 7, 11, 11).
-passes4(13473, 72241, vikhammer_3, 8, 12, 12).
-passes4(13473, 72253, vikhammerløkka, 9, 13, 13).
+passes4(13475, 72254, vikhammerløkka, 2, 999, 0).
+passes4(13475, 73361, vikhammerdalen, 3, 1, 1).
+passes4(13475, 72637, sveberg_handelspark, 4, 9, 9).
+passes4(13475, 75190, bjørnmyra, 5, 11, 11).
+passes4(13475, 73383, svebergsvegen, 6, 12, 12).
+passes4(13475, 73372, sveberghallen, 7, 14, 14).
+passes4(13475, 73378, svebergkrysset, 8, 15, 15).
+passes4(13475, 73814, smeplassen, 9, 21, 21).
+passes4(13475, 73813, smeplassen, 10, 22, 22).
+passes4(13475, 71579, hommelvik_stasjon, 11, 26, 26).
 
-passes4(13474, 71578, hommelvik_stasjon, 2, 999, 0).
-passes4(13474, 71586, hommelvik_ungdomsskole, 3, 1, 1).
-passes4(13474, 71571, hommelvik_skole, 4, 2, 2).
-passes4(13474, 71565, hommelvik_sjøside, 5, 4, 4).
-passes4(13474, 73813, smeplassen, 6, 5, 5).
-passes4(13474, 72637, sveberg_handelspark, 7, 12, 12).
-passes4(13474, 75190, bjørnmyra, 8, 13, 13).
-passes4(13474, 73383, svebergsvegen, 9, 14, 14).
-passes4(13474, 73372, sveberghallen, 10, 16, 16).
-passes4(13474, 73377, svebergkrysset, 11, 17, 17).
-passes4(13474, 109165, vikhammerdalen, 12, 25, 25).
-passes4(13474, 72241, vikhammer_3, 13, 26, 26).
-passes4(13474, 72253, vikhammerløkka, 14, 27, 27).
+passes4(13480, 72254, vikhammerløkka, 2, 999, 0).
+passes4(13480, 73361, vikhammerdalen, 3, 1, 1).
+passes4(13480, 72637, sveberg_handelspark, 4, 9, 9).
+passes4(13480, 75190, bjørnmyra, 5, 11, 11).
+passes4(13480, 73383, svebergsvegen, 6, 12, 12).
+passes4(13480, 73372, sveberghallen, 7, 14, 14).
+passes4(13480, 73378, svebergkrysset, 8, 15, 15).
+passes4(13480, 73814, smeplassen, 9, 21, 21).
+passes4(13480, 71562, hommelvik_sjøside, 10, 23, 23).
+passes4(13480, 108591, havneveien, 11, 25, 25).
+passes4(13480, 71579, hommelvik_stasjon, 12, 27, 27).
 
-passes4(13477, 72254, vikhammerløkka, 2, 999, 0).
-passes4(13477, 73361, vikhammerdalen, 3, 1, 1).
-passes4(13477, 72637, sveberg_handelspark, 4, 9, 9).
-passes4(13477, 75190, bjørnmyra, 5, 11, 11).
-passes4(13477, 73383, svebergsvegen, 6, 12, 12).
-passes4(13477, 73372, sveberghallen, 7, 14, 14).
-passes4(13477, 73378, svebergkrysset, 8, 15, 15).
-passes4(13477, 73814, smeplassen, 9, 21, 21).
-passes4(13477, 73813, smeplassen, 10, 22, 22).
-passes4(13477, 71579, hommelvik_stasjon, 11, 26, 26).
+passes4(13493, 100322, brekstad_ferjekai, 2, 999, 0).
+passes4(13493, 71943, valset_ferjekai, 3, 25, 25).
 
-passes4(13482, 72254, vikhammerløkka, 2, 999, 0).
-passes4(13482, 73361, vikhammerdalen, 3, 1, 1).
-passes4(13482, 72637, sveberg_handelspark, 4, 9, 9).
-passes4(13482, 75190, bjørnmyra, 5, 11, 11).
-passes4(13482, 73383, svebergsvegen, 6, 12, 12).
-passes4(13482, 73372, sveberghallen, 7, 14, 14).
-passes4(13482, 73378, svebergkrysset, 8, 15, 15).
-passes4(13482, 73814, smeplassen, 9, 21, 21).
-passes4(13482, 71562, hommelvik_sjøside, 10, 23, 23).
-passes4(13482, 108591, havneveien, 11, 25, 25).
-passes4(13482, 71579, hommelvik_stasjon, 12, 27, 27).
-
-passes4(13495, 100322, brekstad_ferjekai, 2, 999, 0).
-passes4(13495, 71943, valset_ferjekai, 3, 25, 25).
-
-passes4(13529, 71943, valset_ferjekai, 2, 999, 0).
-passes4(13529, 100322, brekstad_ferjekai, 3, 25, 25).
+passes4(13527, 71943, valset_ferjekai, 2, 999, 0).
+passes4(13527, 100322, brekstad_ferjekai, 3, 25, 25).
 
 passes4(136, 73482, sæterbakken, 2, 999, 0).
 passes4(136, 74004, fortunalia, 3, 1, 1).
@@ -29158,572 +29158,572 @@ passes4(136, 75722, granhaugan, 47, 52, 52).
 passes4(136, 73046, mikkelvegen, 48, 53, 53).
 passes4(136, 103580, paul_skolemesters_veg, 49, 55, 55).
 
-passes4(13629, 100415, flakk_ferjekai, 2, 999, 0).
-passes4(13629, 71720, rørvik_ferjekai, 3, 25, 25).
+passes4(13627, 100415, flakk_ferjekai, 2, 999, 0).
+passes4(13627, 71720, rørvik_ferjekai, 3, 25, 25).
 
-passes4(13748, 71720, rørvik_ferjekai, 2, 999, 0).
-passes4(13748, 100415, flakk_ferjekai, 3, 25, 25).
+passes4(13746, 71720, rørvik_ferjekai, 2, 999, 0).
+passes4(13746, 100415, flakk_ferjekai, 3, 25, 25).
 
-passes4(13867, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13867, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13867, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13867, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13867, 77622, j_p_holans_gate, 6, 5, 5).
-passes4(13867, 110812, stokkan_nedre, 7, 6, 6).
-passes4(13867, 76940, blåveislia, 8, 7, 7).
-passes4(13867, 76439, stokkanvegen, 9, 7, 7).
-passes4(13867, 77625, fagerlia, 10, 8, 8).
-passes4(13867, 76956, dullumfeltet, 11, 9, 9).
-passes4(13867, 77629, granittvegen, 12, 10, 10).
-passes4(13867, 76431, flintvegen, 13, 11, 11).
-passes4(13867, 77101, malmtunet, 14, 12, 12).
-passes4(13867, 77641, remyra_grendahus, 15, 12, 12).
-passes4(13867, 77100, malmtunet, 16, 13, 13).
-passes4(13867, 76432, flintvegen, 17, 14, 14).
-passes4(13867, 77630, granittvegen, 18, 15, 15).
-passes4(13867, 76954, dullumfeltet, 19, 16, 16).
-passes4(13867, 77626, fagerlia, 20, 17, 17).
-passes4(13867, 76438, stokkanvegen, 21, 18, 18).
-passes4(13867, 76941, blåveislia, 22, 18, 18).
-passes4(13867, 76445, stokkan_nedre, 23, 19, 19).
-passes4(13867, 110273, fosslia_fjellhall, 24, 20, 20).
-passes4(13867, 76415, stjørdalshallen, 25, 21, 21).
-passes4(13867, 110275, sigurd_jarls_veg, 26, 22, 22).
-passes4(13867, 77344, halsen_ungdomsskole, 27, 24, 24).
-passes4(13867, 77615, stjørdal_torg, 28, 25, 25).
-passes4(13867, 102047, stjørdal_stasjon, 29, 27, 27).
-passes4(13867, 77261, tangen_sør, 30, 30, 30).
-passes4(13867, 76385, tangen_nord, 31, 31, 31).
-passes4(13867, 76340, ole_vig_vgs_sutterøy, 32, 34, 34).
+passes4(13865, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13865, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13865, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13865, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13865, 77622, j_p_holans_gate, 6, 5, 5).
+passes4(13865, 110812, stokkan_nedre, 7, 6, 6).
+passes4(13865, 76940, blåveislia, 8, 7, 7).
+passes4(13865, 76439, stokkanvegen, 9, 7, 7).
+passes4(13865, 77625, fagerlia, 10, 8, 8).
+passes4(13865, 76956, dullumfeltet, 11, 9, 9).
+passes4(13865, 77629, granittvegen, 12, 10, 10).
+passes4(13865, 76431, flintvegen, 13, 11, 11).
+passes4(13865, 77101, malmtunet, 14, 12, 12).
+passes4(13865, 77641, remyra_grendahus, 15, 12, 12).
+passes4(13865, 77100, malmtunet, 16, 13, 13).
+passes4(13865, 76432, flintvegen, 17, 14, 14).
+passes4(13865, 77630, granittvegen, 18, 15, 15).
+passes4(13865, 76954, dullumfeltet, 19, 16, 16).
+passes4(13865, 77626, fagerlia, 20, 17, 17).
+passes4(13865, 76438, stokkanvegen, 21, 18, 18).
+passes4(13865, 76941, blåveislia, 22, 18, 18).
+passes4(13865, 76445, stokkan_nedre, 23, 19, 19).
+passes4(13865, 110273, fosslia_fjellhall, 24, 20, 20).
+passes4(13865, 76415, stjørdalshallen, 25, 21, 21).
+passes4(13865, 110275, sigurd_jarls_veg, 26, 22, 22).
+passes4(13865, 77344, halsen_ungdomsskole, 27, 24, 24).
+passes4(13865, 77615, stjørdal_torg, 28, 25, 25).
+passes4(13865, 102047, stjørdal_stasjon, 29, 27, 27).
+passes4(13865, 77261, tangen_sør, 30, 30, 30).
+passes4(13865, 76385, tangen_nord, 31, 31, 31).
+passes4(13865, 76340, ole_vig_vgs_sutterøy, 32, 34, 34).
 
-passes4(13868, 77641, remyra_grendahus, 2, 999, 0).
-passes4(13868, 77100, malmtunet, 3, 0, 0).
-passes4(13868, 76432, flintvegen, 4, 1, 1).
-passes4(13868, 77630, granittvegen, 5, 3, 3).
-passes4(13868, 76954, dullumfeltet, 6, 4, 4).
-passes4(13868, 77626, fagerlia, 7, 5, 5).
-passes4(13868, 76438, stokkanvegen, 8, 6, 6).
-passes4(13868, 76941, blåveislia, 9, 7, 7).
-passes4(13868, 76445, stokkan_nedre, 10, 8, 8).
-passes4(13868, 110273, fosslia_fjellhall, 11, 10, 10).
-passes4(13868, 76286, fosslia_skole, 12, 14, 14).
-passes4(13868, 76415, stjørdalshallen, 13, 19, 19).
-passes4(13868, 110275, sigurd_jarls_veg, 14, 20, 20).
-passes4(13868, 77344, halsen_ungdomsskole, 15, 22, 22).
-passes4(13868, 77615, stjørdal_torg, 16, 23, 23).
-passes4(13868, 102047, stjørdal_stasjon, 17, 25, 25).
+passes4(13866, 77641, remyra_grendahus, 2, 999, 0).
+passes4(13866, 77100, malmtunet, 3, 0, 0).
+passes4(13866, 76432, flintvegen, 4, 1, 1).
+passes4(13866, 77630, granittvegen, 5, 3, 3).
+passes4(13866, 76954, dullumfeltet, 6, 4, 4).
+passes4(13866, 77626, fagerlia, 7, 5, 5).
+passes4(13866, 76438, stokkanvegen, 8, 6, 6).
+passes4(13866, 76941, blåveislia, 9, 7, 7).
+passes4(13866, 76445, stokkan_nedre, 10, 8, 8).
+passes4(13866, 110273, fosslia_fjellhall, 11, 10, 10).
+passes4(13866, 76286, fosslia_skole, 12, 14, 14).
+passes4(13866, 76415, stjørdalshallen, 13, 19, 19).
+passes4(13866, 110275, sigurd_jarls_veg, 14, 20, 20).
+passes4(13866, 77344, halsen_ungdomsskole, 15, 22, 22).
+passes4(13866, 77615, stjørdal_torg, 16, 23, 23).
+passes4(13866, 102047, stjørdal_stasjon, 17, 25, 25).
 
-passes4(13869, 76386, tangen_nord, 2, 999, 0).
-passes4(13869, 110276, tangen_sør, 3, 1, 1).
-passes4(13869, 102047, stjørdal_stasjon, 4, 4, 4).
-passes4(13869, 77616, stjørdal_torg, 5, 7, 7).
-passes4(13869, 76409, sigurd_jarls_veg, 6, 9, 9).
-passes4(13869, 76414, stjørdalshallen, 7, 10, 10).
-passes4(13869, 77622, j_p_holans_gate, 8, 11, 11).
-passes4(13869, 110812, stokkan_nedre, 9, 12, 12).
-passes4(13869, 76940, blåveislia, 10, 13, 13).
-passes4(13869, 76439, stokkanvegen, 11, 13, 13).
-passes4(13869, 77625, fagerlia, 12, 14, 14).
-passes4(13869, 76956, dullumfeltet, 13, 15, 15).
-passes4(13869, 77629, granittvegen, 14, 16, 16).
-passes4(13869, 76431, flintvegen, 15, 17, 17).
-passes4(13869, 77101, malmtunet, 16, 18, 18).
-passes4(13869, 77641, remyra_grendahus, 17, 19, 19).
+passes4(13867, 76386, tangen_nord, 2, 999, 0).
+passes4(13867, 110276, tangen_sør, 3, 1, 1).
+passes4(13867, 102047, stjørdal_stasjon, 4, 4, 4).
+passes4(13867, 77616, stjørdal_torg, 5, 7, 7).
+passes4(13867, 76409, sigurd_jarls_veg, 6, 9, 9).
+passes4(13867, 76414, stjørdalshallen, 7, 10, 10).
+passes4(13867, 77622, j_p_holans_gate, 8, 11, 11).
+passes4(13867, 110812, stokkan_nedre, 9, 12, 12).
+passes4(13867, 76940, blåveislia, 10, 13, 13).
+passes4(13867, 76439, stokkanvegen, 11, 13, 13).
+passes4(13867, 77625, fagerlia, 12, 14, 14).
+passes4(13867, 76956, dullumfeltet, 13, 15, 15).
+passes4(13867, 77629, granittvegen, 14, 16, 16).
+passes4(13867, 76431, flintvegen, 15, 17, 17).
+passes4(13867, 77101, malmtunet, 16, 18, 18).
+passes4(13867, 77641, remyra_grendahus, 17, 19, 19).
 
-passes4(13870, 76386, tangen_nord, 2, 999, 0).
-passes4(13870, 110276, tangen_sør, 3, 1, 1).
-passes4(13870, 102047, stjørdal_stasjon, 4, 4, 4).
-passes4(13870, 77616, stjørdal_torg, 5, 7, 7).
-passes4(13870, 76409, sigurd_jarls_veg, 6, 9, 9).
-passes4(13870, 76414, stjørdalshallen, 7, 10, 10).
-passes4(13870, 77622, j_p_holans_gate, 8, 11, 11).
-passes4(13870, 110812, stokkan_nedre, 9, 12, 12).
-passes4(13870, 76940, blåveislia, 10, 13, 13).
-passes4(13870, 76439, stokkanvegen, 11, 13, 13).
-passes4(13870, 77625, fagerlia, 12, 14, 14).
-passes4(13870, 76956, dullumfeltet, 13, 15, 15).
-passes4(13870, 77629, granittvegen, 14, 16, 16).
-passes4(13870, 76431, flintvegen, 15, 17, 17).
-passes4(13870, 77101, malmtunet, 16, 18, 18).
-passes4(13870, 77641, remyra_grendahus, 17, 18, 18).
-passes4(13870, 77100, malmtunet, 18, 19, 19).
-passes4(13870, 76432, flintvegen, 19, 20, 20).
-passes4(13870, 77630, granittvegen, 20, 21, 21).
-passes4(13870, 76954, dullumfeltet, 21, 22, 22).
-passes4(13870, 77626, fagerlia, 22, 23, 23).
-passes4(13870, 76438, stokkanvegen, 23, 24, 24).
-passes4(13870, 76941, blåveislia, 24, 25, 25).
-passes4(13870, 76445, stokkan_nedre, 25, 26, 26).
-passes4(13870, 110273, fosslia_fjellhall, 26, 27, 27).
-passes4(13870, 76415, stjørdalshallen, 27, 28, 28).
-passes4(13870, 110275, sigurd_jarls_veg, 28, 29, 29).
-passes4(13870, 77344, halsen_ungdomsskole, 29, 31, 31).
-passes4(13870, 77615, stjørdal_torg, 30, 32, 32).
-passes4(13870, 102047, stjørdal_stasjon, 31, 34, 34).
+passes4(13868, 76386, tangen_nord, 2, 999, 0).
+passes4(13868, 110276, tangen_sør, 3, 1, 1).
+passes4(13868, 102047, stjørdal_stasjon, 4, 4, 4).
+passes4(13868, 77616, stjørdal_torg, 5, 7, 7).
+passes4(13868, 76409, sigurd_jarls_veg, 6, 9, 9).
+passes4(13868, 76414, stjørdalshallen, 7, 10, 10).
+passes4(13868, 77622, j_p_holans_gate, 8, 11, 11).
+passes4(13868, 110812, stokkan_nedre, 9, 12, 12).
+passes4(13868, 76940, blåveislia, 10, 13, 13).
+passes4(13868, 76439, stokkanvegen, 11, 13, 13).
+passes4(13868, 77625, fagerlia, 12, 14, 14).
+passes4(13868, 76956, dullumfeltet, 13, 15, 15).
+passes4(13868, 77629, granittvegen, 14, 16, 16).
+passes4(13868, 76431, flintvegen, 15, 17, 17).
+passes4(13868, 77101, malmtunet, 16, 18, 18).
+passes4(13868, 77641, remyra_grendahus, 17, 18, 18).
+passes4(13868, 77100, malmtunet, 18, 19, 19).
+passes4(13868, 76432, flintvegen, 19, 20, 20).
+passes4(13868, 77630, granittvegen, 20, 21, 21).
+passes4(13868, 76954, dullumfeltet, 21, 22, 22).
+passes4(13868, 77626, fagerlia, 22, 23, 23).
+passes4(13868, 76438, stokkanvegen, 23, 24, 24).
+passes4(13868, 76941, blåveislia, 24, 25, 25).
+passes4(13868, 76445, stokkan_nedre, 25, 26, 26).
+passes4(13868, 110273, fosslia_fjellhall, 26, 27, 27).
+passes4(13868, 76415, stjørdalshallen, 27, 28, 28).
+passes4(13868, 110275, sigurd_jarls_veg, 28, 29, 29).
+passes4(13868, 77344, halsen_ungdomsskole, 29, 31, 31).
+passes4(13868, 77615, stjørdal_torg, 30, 32, 32).
+passes4(13868, 102047, stjørdal_stasjon, 31, 34, 34).
 
-passes4(13872, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13872, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13872, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13872, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13872, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13872, 76286, fosslia_skole, 7, 10, 10).
-passes4(13872, 110812, stokkan_nedre, 8, 13, 13).
-passes4(13872, 76940, blåveislia, 9, 14, 14).
-passes4(13872, 76439, stokkanvegen, 10, 14, 14).
-passes4(13872, 77625, fagerlia, 11, 15, 15).
-passes4(13872, 76956, dullumfeltet, 12, 16, 16).
-passes4(13872, 77629, granittvegen, 13, 18, 18).
-passes4(13872, 76431, flintvegen, 14, 19, 19).
-passes4(13872, 77101, malmtunet, 15, 20, 20).
-passes4(13872, 77641, remyra_grendahus, 16, 21, 21).
-passes4(13872, 77100, malmtunet, 17, 22, 22).
-passes4(13872, 76432, flintvegen, 18, 23, 23).
-passes4(13872, 77630, granittvegen, 19, 24, 24).
-passes4(13872, 76954, dullumfeltet, 20, 25, 25).
-passes4(13872, 77626, fagerlia, 21, 26, 26).
-passes4(13872, 76438, stokkanvegen, 22, 27, 27).
-passes4(13872, 76941, blåveislia, 23, 27, 27).
-passes4(13872, 76445, stokkan_nedre, 24, 28, 28).
-passes4(13872, 110273, fosslia_fjellhall, 25, 30, 30).
-passes4(13872, 76415, stjørdalshallen, 26, 31, 31).
-passes4(13872, 110275, sigurd_jarls_veg, 27, 32, 32).
-passes4(13872, 77344, halsen_ungdomsskole, 28, 34, 34).
-passes4(13872, 77615, stjørdal_torg, 29, 35, 35).
-passes4(13872, 102047, stjørdal_stasjon, 30, 37, 37).
+passes4(13870, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13870, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13870, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13870, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13870, 77622, j_p_holans_gate, 6, 6, 6).
+passes4(13870, 76286, fosslia_skole, 7, 10, 10).
+passes4(13870, 110812, stokkan_nedre, 8, 13, 13).
+passes4(13870, 76940, blåveislia, 9, 14, 14).
+passes4(13870, 76439, stokkanvegen, 10, 14, 14).
+passes4(13870, 77625, fagerlia, 11, 15, 15).
+passes4(13870, 76956, dullumfeltet, 12, 16, 16).
+passes4(13870, 77629, granittvegen, 13, 18, 18).
+passes4(13870, 76431, flintvegen, 14, 19, 19).
+passes4(13870, 77101, malmtunet, 15, 20, 20).
+passes4(13870, 77641, remyra_grendahus, 16, 21, 21).
+passes4(13870, 77100, malmtunet, 17, 22, 22).
+passes4(13870, 76432, flintvegen, 18, 23, 23).
+passes4(13870, 77630, granittvegen, 19, 24, 24).
+passes4(13870, 76954, dullumfeltet, 20, 25, 25).
+passes4(13870, 77626, fagerlia, 21, 26, 26).
+passes4(13870, 76438, stokkanvegen, 22, 27, 27).
+passes4(13870, 76941, blåveislia, 23, 27, 27).
+passes4(13870, 76445, stokkan_nedre, 24, 28, 28).
+passes4(13870, 110273, fosslia_fjellhall, 25, 30, 30).
+passes4(13870, 76415, stjørdalshallen, 26, 31, 31).
+passes4(13870, 110275, sigurd_jarls_veg, 27, 32, 32).
+passes4(13870, 77344, halsen_ungdomsskole, 28, 34, 34).
+passes4(13870, 77615, stjørdal_torg, 29, 35, 35).
+passes4(13870, 102047, stjørdal_stasjon, 30, 37, 37).
 
-passes4(13873, 77641, remyra_grendahus, 2, 999, 0).
-passes4(13873, 77100, malmtunet, 3, 0, 0).
-passes4(13873, 76432, flintvegen, 4, 1, 1).
-passes4(13873, 77630, granittvegen, 5, 2, 2).
-passes4(13873, 76954, dullumfeltet, 6, 3, 3).
-passes4(13873, 77626, fagerlia, 7, 4, 4).
-passes4(13873, 76438, stokkanvegen, 8, 5, 5).
-passes4(13873, 76941, blåveislia, 9, 5, 5).
-passes4(13873, 76445, stokkan_nedre, 10, 6, 6).
-passes4(13873, 110273, fosslia_fjellhall, 11, 8, 8).
-passes4(13873, 76415, stjørdalshallen, 12, 9, 9).
-passes4(13873, 110275, sigurd_jarls_veg, 13, 10, 10).
-passes4(13873, 77344, halsen_ungdomsskole, 14, 12, 12).
-passes4(13873, 77615, stjørdal_torg, 15, 13, 13).
-passes4(13873, 102047, stjørdal_stasjon, 16, 15, 15).
-passes4(13873, 77261, tangen_sør, 17, 18, 18).
-passes4(13873, 76385, tangen_nord, 18, 19, 19).
+passes4(13871, 77641, remyra_grendahus, 2, 999, 0).
+passes4(13871, 77100, malmtunet, 3, 0, 0).
+passes4(13871, 76432, flintvegen, 4, 1, 1).
+passes4(13871, 77630, granittvegen, 5, 2, 2).
+passes4(13871, 76954, dullumfeltet, 6, 3, 3).
+passes4(13871, 77626, fagerlia, 7, 4, 4).
+passes4(13871, 76438, stokkanvegen, 8, 5, 5).
+passes4(13871, 76941, blåveislia, 9, 5, 5).
+passes4(13871, 76445, stokkan_nedre, 10, 6, 6).
+passes4(13871, 110273, fosslia_fjellhall, 11, 8, 8).
+passes4(13871, 76415, stjørdalshallen, 12, 9, 9).
+passes4(13871, 110275, sigurd_jarls_veg, 13, 10, 10).
+passes4(13871, 77344, halsen_ungdomsskole, 14, 12, 12).
+passes4(13871, 77615, stjørdal_torg, 15, 13, 13).
+passes4(13871, 102047, stjørdal_stasjon, 16, 15, 15).
+passes4(13871, 77261, tangen_sør, 17, 18, 18).
+passes4(13871, 76385, tangen_nord, 18, 19, 19).
 
-passes4(13876, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13876, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13876, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13876, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13876, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13876, 110812, stokkan_nedre, 7, 7, 7).
-passes4(13876, 76940, blåveislia, 8, 8, 8).
-passes4(13876, 76439, stokkanvegen, 9, 8, 8).
-passes4(13876, 77625, fagerlia, 10, 9, 9).
-passes4(13876, 76956, dullumfeltet, 11, 10, 10).
-passes4(13876, 77629, granittvegen, 12, 11, 11).
-passes4(13876, 76431, flintvegen, 13, 12, 12).
-passes4(13876, 77101, malmtunet, 14, 13, 13).
-passes4(13876, 77641, remyra_grendahus, 15, 14, 14).
+passes4(13874, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13874, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13874, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13874, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13874, 77622, j_p_holans_gate, 6, 6, 6).
+passes4(13874, 110812, stokkan_nedre, 7, 7, 7).
+passes4(13874, 76940, blåveislia, 8, 8, 8).
+passes4(13874, 76439, stokkanvegen, 9, 8, 8).
+passes4(13874, 77625, fagerlia, 10, 9, 9).
+passes4(13874, 76956, dullumfeltet, 11, 10, 10).
+passes4(13874, 77629, granittvegen, 12, 11, 11).
+passes4(13874, 76431, flintvegen, 13, 12, 12).
+passes4(13874, 77101, malmtunet, 14, 13, 13).
+passes4(13874, 77641, remyra_grendahus, 15, 14, 14).
 
-passes4(13880, 77641, remyra_grendahus, 2, 999, 0).
-passes4(13880, 77100, malmtunet, 3, 0, 0).
-passes4(13880, 76432, flintvegen, 4, 1, 1).
-passes4(13880, 77630, granittvegen, 5, 2, 2).
-passes4(13880, 76954, dullumfeltet, 6, 3, 3).
-passes4(13880, 77626, fagerlia, 7, 4, 4).
-passes4(13880, 76438, stokkanvegen, 8, 5, 5).
-passes4(13880, 76941, blåveislia, 9, 5, 5).
-passes4(13880, 76445, stokkan_nedre, 10, 6, 6).
-passes4(13880, 110273, fosslia_fjellhall, 11, 8, 8).
-passes4(13880, 76415, stjørdalshallen, 12, 9, 9).
-passes4(13880, 110275, sigurd_jarls_veg, 13, 10, 10).
-passes4(13880, 77344, halsen_ungdomsskole, 14, 11, 11).
-passes4(13880, 77615, stjørdal_torg, 15, 12, 12).
-passes4(13880, 102047, stjørdal_stasjon, 16, 14, 14).
+passes4(13878, 77641, remyra_grendahus, 2, 999, 0).
+passes4(13878, 77100, malmtunet, 3, 0, 0).
+passes4(13878, 76432, flintvegen, 4, 1, 1).
+passes4(13878, 77630, granittvegen, 5, 2, 2).
+passes4(13878, 76954, dullumfeltet, 6, 3, 3).
+passes4(13878, 77626, fagerlia, 7, 4, 4).
+passes4(13878, 76438, stokkanvegen, 8, 5, 5).
+passes4(13878, 76941, blåveislia, 9, 5, 5).
+passes4(13878, 76445, stokkan_nedre, 10, 6, 6).
+passes4(13878, 110273, fosslia_fjellhall, 11, 8, 8).
+passes4(13878, 76415, stjørdalshallen, 12, 9, 9).
+passes4(13878, 110275, sigurd_jarls_veg, 13, 10, 10).
+passes4(13878, 77344, halsen_ungdomsskole, 14, 11, 11).
+passes4(13878, 77615, stjørdal_torg, 15, 12, 12).
+passes4(13878, 102047, stjørdal_stasjon, 16, 14, 14).
 
-passes4(13887, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13887, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13887, 77342, halsen_ungdomsskole, 4, 4, 4).
-passes4(13887, 76409, sigurd_jarls_veg, 5, 6, 6).
-passes4(13887, 76414, stjørdalshallen, 6, 7, 7).
-passes4(13887, 77622, j_p_holans_gate, 7, 8, 8).
-passes4(13887, 110812, stokkan_nedre, 8, 9, 9).
-passes4(13887, 76940, blåveislia, 9, 10, 10).
-passes4(13887, 76439, stokkanvegen, 10, 10, 10).
-passes4(13887, 77625, fagerlia, 11, 11, 11).
-passes4(13887, 76956, dullumfeltet, 12, 12, 12).
-passes4(13887, 77629, granittvegen, 13, 14, 14).
-passes4(13887, 76431, flintvegen, 14, 15, 15).
-passes4(13887, 77101, malmtunet, 15, 16, 16).
-passes4(13887, 77641, remyra_grendahus, 16, 16, 16).
-passes4(13887, 77100, malmtunet, 17, 17, 17).
-passes4(13887, 76432, flintvegen, 18, 18, 18).
-passes4(13887, 77630, granittvegen, 19, 19, 19).
-passes4(13887, 76954, dullumfeltet, 20, 20, 20).
-passes4(13887, 77626, fagerlia, 21, 21, 21).
-passes4(13887, 76438, stokkanvegen, 22, 22, 22).
-passes4(13887, 76941, blåveislia, 23, 22, 22).
-passes4(13887, 76445, stokkan_nedre, 24, 23, 23).
-passes4(13887, 110273, fosslia_fjellhall, 25, 25, 25).
-passes4(13887, 76415, stjørdalshallen, 26, 26, 26).
-passes4(13887, 110275, sigurd_jarls_veg, 27, 27, 27).
-passes4(13887, 77344, halsen_ungdomsskole, 28, 29, 29).
-passes4(13887, 77615, stjørdal_torg, 29, 30, 30).
-passes4(13887, 102047, stjørdal_stasjon, 30, 32, 32).
+passes4(13885, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13885, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13885, 77342, halsen_ungdomsskole, 4, 4, 4).
+passes4(13885, 76409, sigurd_jarls_veg, 5, 6, 6).
+passes4(13885, 76414, stjørdalshallen, 6, 7, 7).
+passes4(13885, 77622, j_p_holans_gate, 7, 8, 8).
+passes4(13885, 110812, stokkan_nedre, 8, 9, 9).
+passes4(13885, 76940, blåveislia, 9, 10, 10).
+passes4(13885, 76439, stokkanvegen, 10, 10, 10).
+passes4(13885, 77625, fagerlia, 11, 11, 11).
+passes4(13885, 76956, dullumfeltet, 12, 12, 12).
+passes4(13885, 77629, granittvegen, 13, 14, 14).
+passes4(13885, 76431, flintvegen, 14, 15, 15).
+passes4(13885, 77101, malmtunet, 15, 16, 16).
+passes4(13885, 77641, remyra_grendahus, 16, 16, 16).
+passes4(13885, 77100, malmtunet, 17, 17, 17).
+passes4(13885, 76432, flintvegen, 18, 18, 18).
+passes4(13885, 77630, granittvegen, 19, 19, 19).
+passes4(13885, 76954, dullumfeltet, 20, 20, 20).
+passes4(13885, 77626, fagerlia, 21, 21, 21).
+passes4(13885, 76438, stokkanvegen, 22, 22, 22).
+passes4(13885, 76941, blåveislia, 23, 22, 22).
+passes4(13885, 76445, stokkan_nedre, 24, 23, 23).
+passes4(13885, 110273, fosslia_fjellhall, 25, 25, 25).
+passes4(13885, 76415, stjørdalshallen, 26, 26, 26).
+passes4(13885, 110275, sigurd_jarls_veg, 27, 27, 27).
+passes4(13885, 77344, halsen_ungdomsskole, 28, 29, 29).
+passes4(13885, 77615, stjørdal_torg, 29, 30, 30).
+passes4(13885, 102047, stjørdal_stasjon, 30, 32, 32).
 
-passes4(13888, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13888, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13888, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13888, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13888, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13888, 110812, stokkan_nedre, 7, 7, 7).
-passes4(13888, 76940, blåveislia, 8, 8, 8).
-passes4(13888, 76439, stokkanvegen, 9, 8, 8).
-passes4(13888, 77625, fagerlia, 10, 9, 9).
-passes4(13888, 76956, dullumfeltet, 11, 10, 10).
-passes4(13888, 77629, granittvegen, 12, 11, 11).
-passes4(13888, 76431, flintvegen, 13, 12, 12).
-passes4(13888, 77101, malmtunet, 14, 13, 13).
-passes4(13888, 77641, remyra_grendahus, 15, 13, 13).
-passes4(13888, 77100, malmtunet, 16, 14, 14).
-passes4(13888, 76432, flintvegen, 17, 15, 15).
-passes4(13888, 77630, granittvegen, 18, 16, 16).
-passes4(13888, 76954, dullumfeltet, 19, 17, 17).
-passes4(13888, 77626, fagerlia, 20, 18, 18).
-passes4(13888, 76438, stokkanvegen, 21, 19, 19).
-passes4(13888, 76941, blåveislia, 22, 19, 19).
-passes4(13888, 76445, stokkan_nedre, 23, 20, 20).
-passes4(13888, 110273, fosslia_fjellhall, 24, 21, 21).
-passes4(13888, 76415, stjørdalshallen, 25, 22, 22).
-passes4(13888, 110275, sigurd_jarls_veg, 26, 23, 23).
-passes4(13888, 77344, halsen_ungdomsskole, 27, 25, 25).
-passes4(13888, 77615, stjørdal_torg, 28, 26, 26).
-passes4(13888, 102047, stjørdal_stasjon, 29, 28, 28).
+passes4(13886, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13886, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13886, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13886, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13886, 77622, j_p_holans_gate, 6, 6, 6).
+passes4(13886, 110812, stokkan_nedre, 7, 7, 7).
+passes4(13886, 76940, blåveislia, 8, 8, 8).
+passes4(13886, 76439, stokkanvegen, 9, 8, 8).
+passes4(13886, 77625, fagerlia, 10, 9, 9).
+passes4(13886, 76956, dullumfeltet, 11, 10, 10).
+passes4(13886, 77629, granittvegen, 12, 11, 11).
+passes4(13886, 76431, flintvegen, 13, 12, 12).
+passes4(13886, 77101, malmtunet, 14, 13, 13).
+passes4(13886, 77641, remyra_grendahus, 15, 13, 13).
+passes4(13886, 77100, malmtunet, 16, 14, 14).
+passes4(13886, 76432, flintvegen, 17, 15, 15).
+passes4(13886, 77630, granittvegen, 18, 16, 16).
+passes4(13886, 76954, dullumfeltet, 19, 17, 17).
+passes4(13886, 77626, fagerlia, 20, 18, 18).
+passes4(13886, 76438, stokkanvegen, 21, 19, 19).
+passes4(13886, 76941, blåveislia, 22, 19, 19).
+passes4(13886, 76445, stokkan_nedre, 23, 20, 20).
+passes4(13886, 110273, fosslia_fjellhall, 24, 21, 21).
+passes4(13886, 76415, stjørdalshallen, 25, 22, 22).
+passes4(13886, 110275, sigurd_jarls_veg, 26, 23, 23).
+passes4(13886, 77344, halsen_ungdomsskole, 27, 25, 25).
+passes4(13886, 77615, stjørdal_torg, 28, 26, 26).
+passes4(13886, 102047, stjørdal_stasjon, 29, 28, 28).
 
-passes4(13941, 109522, husbyåsen_snuplass, 2, 999, 0).
-passes4(13941, 109518, eventyrskogen, 3, 1, 1).
-passes4(13941, 76345, terrassehusene_øvre, 4, 3, 3).
-passes4(13941, 76426, husby, 5, 4, 4).
-passes4(13941, 76415, stjørdalshallen, 6, 6, 6).
-passes4(13941, 110275, sigurd_jarls_veg, 7, 7, 7).
-passes4(13941, 77344, halsen_ungdomsskole, 8, 8, 8).
-passes4(13941, 77615, stjørdal_torg, 9, 9, 9).
-passes4(13941, 102047, stjørdal_stasjon, 10, 11, 11).
+passes4(13939, 109522, husbyåsen_snuplass, 2, 999, 0).
+passes4(13939, 109518, eventyrskogen, 3, 1, 1).
+passes4(13939, 76345, terrassehusene_øvre, 4, 3, 3).
+passes4(13939, 76426, husby, 5, 4, 4).
+passes4(13939, 76415, stjørdalshallen, 6, 6, 6).
+passes4(13939, 110275, sigurd_jarls_veg, 7, 7, 7).
+passes4(13939, 77344, halsen_ungdomsskole, 8, 8, 8).
+passes4(13939, 77615, stjørdal_torg, 9, 9, 9).
+passes4(13939, 102047, stjørdal_stasjon, 10, 11, 11).
 
-passes4(13948, 109522, husbyåsen_snuplass, 2, 999, 0).
-passes4(13948, 109518, eventyrskogen, 3, 1, 1).
-passes4(13948, 76345, terrassehusene_øvre, 4, 3, 3).
-passes4(13948, 76426, husby, 5, 4, 4).
-passes4(13948, 76415, stjørdalshallen, 6, 7, 7).
-passes4(13948, 110275, sigurd_jarls_veg, 7, 8, 8).
-passes4(13948, 77344, halsen_ungdomsskole, 8, 9, 9).
-passes4(13948, 77615, stjørdal_torg, 9, 10, 10).
-passes4(13948, 102047, stjørdal_stasjon, 10, 12, 12).
-passes4(13948, 77261, tangen_sør, 11, 15, 15).
-passes4(13948, 76385, tangen_nord, 12, 16, 16).
+passes4(13946, 109522, husbyåsen_snuplass, 2, 999, 0).
+passes4(13946, 109518, eventyrskogen, 3, 1, 1).
+passes4(13946, 76345, terrassehusene_øvre, 4, 3, 3).
+passes4(13946, 76426, husby, 5, 4, 4).
+passes4(13946, 76415, stjørdalshallen, 6, 7, 7).
+passes4(13946, 110275, sigurd_jarls_veg, 7, 8, 8).
+passes4(13946, 77344, halsen_ungdomsskole, 8, 9, 9).
+passes4(13946, 77615, stjørdal_torg, 9, 10, 10).
+passes4(13946, 102047, stjørdal_stasjon, 10, 12, 12).
+passes4(13946, 77261, tangen_sør, 11, 15, 15).
+passes4(13946, 76385, tangen_nord, 12, 16, 16).
 
-passes4(13949, 76340, ole_vig_vgs_sutterøy, 2, 999, 0).
-passes4(13949, 76386, tangen_nord, 3, 3, 3).
-passes4(13949, 110276, tangen_sør, 4, 4, 4).
-passes4(13949, 102047, stjørdal_stasjon, 5, 8, 8).
-passes4(13949, 77616, stjørdal_torg, 6, 10, 10).
-passes4(13949, 76409, sigurd_jarls_veg, 7, 12, 12).
-passes4(13949, 76414, stjørdalshallen, 8, 13, 13).
-passes4(13949, 77622, j_p_holans_gate, 9, 14, 14).
-passes4(13949, 76425, husby, 10, 15, 15).
-passes4(13949, 76345, terrassehusene_øvre, 11, 17, 17).
-passes4(13949, 109519, eventyrskogen, 12, 19, 19).
-passes4(13949, 109522, husbyåsen_snuplass, 13, 20, 20).
-passes4(13949, 109518, eventyrskogen, 14, 21, 21).
-passes4(13949, 76345, terrassehusene_øvre, 15, 23, 23).
-passes4(13949, 76426, husby, 16, 24, 24).
-passes4(13949, 76415, stjørdalshallen, 17, 27, 27).
-passes4(13949, 110275, sigurd_jarls_veg, 18, 28, 28).
-passes4(13949, 77344, halsen_ungdomsskole, 19, 29, 29).
-passes4(13949, 77615, stjørdal_torg, 20, 31, 31).
-passes4(13949, 102047, stjørdal_stasjon, 21, 33, 33).
+passes4(13947, 76340, ole_vig_vgs_sutterøy, 2, 999, 0).
+passes4(13947, 76386, tangen_nord, 3, 3, 3).
+passes4(13947, 110276, tangen_sør, 4, 4, 4).
+passes4(13947, 102047, stjørdal_stasjon, 5, 8, 8).
+passes4(13947, 77616, stjørdal_torg, 6, 10, 10).
+passes4(13947, 76409, sigurd_jarls_veg, 7, 12, 12).
+passes4(13947, 76414, stjørdalshallen, 8, 13, 13).
+passes4(13947, 77622, j_p_holans_gate, 9, 14, 14).
+passes4(13947, 76425, husby, 10, 15, 15).
+passes4(13947, 76345, terrassehusene_øvre, 11, 17, 17).
+passes4(13947, 109519, eventyrskogen, 12, 19, 19).
+passes4(13947, 109522, husbyåsen_snuplass, 13, 20, 20).
+passes4(13947, 109518, eventyrskogen, 14, 21, 21).
+passes4(13947, 76345, terrassehusene_øvre, 15, 23, 23).
+passes4(13947, 76426, husby, 16, 24, 24).
+passes4(13947, 76415, stjørdalshallen, 17, 27, 27).
+passes4(13947, 110275, sigurd_jarls_veg, 18, 28, 28).
+passes4(13947, 77344, halsen_ungdomsskole, 19, 29, 29).
+passes4(13947, 77615, stjørdal_torg, 20, 31, 31).
+passes4(13947, 102047, stjørdal_stasjon, 21, 33, 33).
 
-passes4(13950, 76386, tangen_nord, 2, 999, 0).
-passes4(13950, 110276, tangen_sør, 3, 1, 1).
-passes4(13950, 102047, stjørdal_stasjon, 4, 5, 5).
-passes4(13950, 77616, stjørdal_torg, 5, 7, 7).
-passes4(13950, 76409, sigurd_jarls_veg, 6, 9, 9).
-passes4(13950, 76414, stjørdalshallen, 7, 10, 10).
-passes4(13950, 77622, j_p_holans_gate, 8, 11, 11).
-passes4(13950, 76425, husby, 9, 12, 12).
-passes4(13950, 76345, terrassehusene_øvre, 10, 14, 14).
-passes4(13950, 109519, eventyrskogen, 11, 16, 16).
-passes4(13950, 109522, husbyåsen_snuplass, 12, 17, 17).
+passes4(13948, 76386, tangen_nord, 2, 999, 0).
+passes4(13948, 110276, tangen_sør, 3, 1, 1).
+passes4(13948, 102047, stjørdal_stasjon, 4, 5, 5).
+passes4(13948, 77616, stjørdal_torg, 5, 7, 7).
+passes4(13948, 76409, sigurd_jarls_veg, 6, 9, 9).
+passes4(13948, 76414, stjørdalshallen, 7, 10, 10).
+passes4(13948, 77622, j_p_holans_gate, 8, 11, 11).
+passes4(13948, 76425, husby, 9, 12, 12).
+passes4(13948, 76345, terrassehusene_øvre, 10, 14, 14).
+passes4(13948, 109519, eventyrskogen, 11, 16, 16).
+passes4(13948, 109522, husbyåsen_snuplass, 12, 17, 17).
 
-passes4(13953, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13953, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13953, 77342, halsen_ungdomsskole, 4, 3, 3).
-passes4(13953, 76409, sigurd_jarls_veg, 5, 5, 5).
-passes4(13953, 76414, stjørdalshallen, 6, 6, 6).
-passes4(13953, 77622, j_p_holans_gate, 7, 7, 7).
-passes4(13953, 76425, husby, 8, 8, 8).
-passes4(13953, 76345, terrassehusene_øvre, 9, 10, 10).
-passes4(13953, 109519, eventyrskogen, 10, 12, 12).
-passes4(13953, 109522, husbyåsen_snuplass, 11, 13, 13).
+passes4(13951, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13951, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13951, 77342, halsen_ungdomsskole, 4, 3, 3).
+passes4(13951, 76409, sigurd_jarls_veg, 5, 5, 5).
+passes4(13951, 76414, stjørdalshallen, 6, 6, 6).
+passes4(13951, 77622, j_p_holans_gate, 7, 7, 7).
+passes4(13951, 76425, husby, 8, 8, 8).
+passes4(13951, 76345, terrassehusene_øvre, 9, 10, 10).
+passes4(13951, 109519, eventyrskogen, 10, 12, 12).
+passes4(13951, 109522, husbyåsen_snuplass, 11, 13, 13).
 
-passes4(13954, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13954, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13954, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13954, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13954, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13954, 76425, husby, 7, 7, 7).
-passes4(13954, 76345, terrassehusene_øvre, 8, 9, 9).
-passes4(13954, 109519, eventyrskogen, 9, 11, 11).
-passes4(13954, 109522, husbyåsen_snuplass, 10, 12, 12).
+passes4(13952, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13952, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13952, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13952, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13952, 77622, j_p_holans_gate, 6, 6, 6).
+passes4(13952, 76425, husby, 7, 7, 7).
+passes4(13952, 76345, terrassehusene_øvre, 8, 9, 9).
+passes4(13952, 109519, eventyrskogen, 9, 11, 11).
+passes4(13952, 109522, husbyåsen_snuplass, 10, 12, 12).
+
+passes4(13955, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13955, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13955, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13955, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13955, 77622, j_p_holans_gate, 6, 6, 6).
+passes4(13955, 76286, fosslia_skole, 7, 7, 7).
+passes4(13955, 76425, husby, 8, 9, 9).
+passes4(13955, 76345, terrassehusene_øvre, 9, 11, 11).
+passes4(13955, 109519, eventyrskogen, 10, 13, 13).
+passes4(13955, 109522, husbyåsen_snuplass, 11, 14, 14).
+passes4(13955, 109518, eventyrskogen, 12, 15, 15).
+passes4(13955, 76345, terrassehusene_øvre, 13, 17, 17).
+passes4(13955, 76426, husby, 14, 18, 18).
+passes4(13955, 76415, stjørdalshallen, 15, 20, 20).
+passes4(13955, 110275, sigurd_jarls_veg, 16, 21, 21).
+passes4(13955, 77344, halsen_ungdomsskole, 17, 22, 22).
+passes4(13955, 77615, stjørdal_torg, 18, 24, 24).
+passes4(13955, 102047, stjørdal_stasjon, 19, 26, 26).
+
+passes4(13956, 109522, husbyåsen_snuplass, 2, 999, 0).
+passes4(13956, 109518, eventyrskogen, 3, 1, 1).
+passes4(13956, 76345, terrassehusene_øvre, 4, 3, 3).
+passes4(13956, 76426, husby, 5, 4, 4).
+passes4(13956, 110273, fosslia_fjellhall, 6, 6, 6).
+passes4(13956, 76415, stjørdalshallen, 7, 7, 7).
+passes4(13956, 110275, sigurd_jarls_veg, 8, 8, 8).
+passes4(13956, 77344, halsen_ungdomsskole, 9, 9, 9).
+passes4(13956, 77615, stjørdal_torg, 10, 10, 10).
+passes4(13956, 102047, stjørdal_stasjon, 11, 12, 12).
+passes4(13956, 77261, tangen_sør, 12, 15, 15).
+passes4(13956, 76385, tangen_nord, 13, 16, 16).
+passes4(13956, 76340, ole_vig_vgs_sutterøy, 14, 19, 19).
 
 passes4(13957, 102047, stjørdal_stasjon, 2, 999, 0).
 passes4(13957, 77616, stjørdal_torg, 3, 2, 2).
 passes4(13957, 76409, sigurd_jarls_veg, 4, 4, 4).
 passes4(13957, 76414, stjørdalshallen, 5, 5, 5).
 passes4(13957, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13957, 76286, fosslia_skole, 7, 7, 7).
-passes4(13957, 76425, husby, 8, 9, 9).
-passes4(13957, 76345, terrassehusene_øvre, 9, 11, 11).
-passes4(13957, 109519, eventyrskogen, 10, 13, 13).
-passes4(13957, 109522, husbyåsen_snuplass, 11, 14, 14).
-passes4(13957, 109518, eventyrskogen, 12, 15, 15).
-passes4(13957, 76345, terrassehusene_øvre, 13, 17, 17).
-passes4(13957, 76426, husby, 14, 18, 18).
-passes4(13957, 76415, stjørdalshallen, 15, 20, 20).
-passes4(13957, 110275, sigurd_jarls_veg, 16, 21, 21).
-passes4(13957, 77344, halsen_ungdomsskole, 17, 22, 22).
-passes4(13957, 77615, stjørdal_torg, 18, 24, 24).
-passes4(13957, 102047, stjørdal_stasjon, 19, 26, 26).
+passes4(13957, 76425, husby, 7, 7, 7).
+passes4(13957, 76345, terrassehusene_øvre, 8, 9, 9).
+passes4(13957, 109519, eventyrskogen, 9, 11, 11).
+passes4(13957, 109522, husbyåsen_snuplass, 10, 12, 12).
+passes4(13957, 109518, eventyrskogen, 11, 13, 13).
+passes4(13957, 76345, terrassehusene_øvre, 12, 15, 15).
+passes4(13957, 76426, husby, 13, 16, 16).
+passes4(13957, 76286, fosslia_skole, 14, 18, 18).
+passes4(13957, 76415, stjørdalshallen, 15, 23, 23).
+passes4(13957, 110275, sigurd_jarls_veg, 16, 24, 24).
+passes4(13957, 77344, halsen_ungdomsskole, 17, 25, 25).
+passes4(13957, 77615, stjørdal_torg, 18, 26, 26).
+passes4(13957, 102047, stjørdal_stasjon, 19, 28, 28).
 
-passes4(13958, 109522, husbyåsen_snuplass, 2, 999, 0).
-passes4(13958, 109518, eventyrskogen, 3, 1, 1).
-passes4(13958, 76345, terrassehusene_øvre, 4, 3, 3).
-passes4(13958, 76426, husby, 5, 4, 4).
-passes4(13958, 110273, fosslia_fjellhall, 6, 6, 6).
-passes4(13958, 76415, stjørdalshallen, 7, 7, 7).
-passes4(13958, 110275, sigurd_jarls_veg, 8, 8, 8).
-passes4(13958, 77344, halsen_ungdomsskole, 9, 9, 9).
-passes4(13958, 77615, stjørdal_torg, 10, 10, 10).
-passes4(13958, 102047, stjørdal_stasjon, 11, 12, 12).
-passes4(13958, 77261, tangen_sør, 12, 15, 15).
-passes4(13958, 76385, tangen_nord, 13, 16, 16).
-passes4(13958, 76340, ole_vig_vgs_sutterøy, 14, 19, 19).
+passes4(13958, 102047, stjørdal_stasjon, 2, 999, 0).
+passes4(13958, 77616, stjørdal_torg, 3, 2, 2).
+passes4(13958, 76409, sigurd_jarls_veg, 4, 4, 4).
+passes4(13958, 76414, stjørdalshallen, 5, 5, 5).
+passes4(13958, 77622, j_p_holans_gate, 6, 6, 6).
+passes4(13958, 76425, husby, 7, 7, 7).
+passes4(13958, 76345, terrassehusene_øvre, 8, 9, 9).
+passes4(13958, 109519, eventyrskogen, 9, 11, 11).
+passes4(13958, 109522, husbyåsen_snuplass, 10, 12, 12).
+passes4(13958, 109518, eventyrskogen, 11, 13, 13).
+passes4(13958, 76345, terrassehusene_øvre, 12, 15, 15).
+passes4(13958, 76426, husby, 13, 16, 16).
+passes4(13958, 76415, stjørdalshallen, 14, 18, 18).
+passes4(13958, 110275, sigurd_jarls_veg, 15, 19, 19).
+passes4(13958, 77344, halsen_ungdomsskole, 16, 20, 20).
+passes4(13958, 77615, stjørdal_torg, 17, 21, 21).
+passes4(13958, 102047, stjørdal_stasjon, 18, 23, 23).
 
-passes4(13959, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13959, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13959, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13959, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13959, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13959, 76425, husby, 7, 7, 7).
-passes4(13959, 76345, terrassehusene_øvre, 8, 9, 9).
-passes4(13959, 109519, eventyrskogen, 9, 11, 11).
-passes4(13959, 109522, husbyåsen_snuplass, 10, 12, 12).
-passes4(13959, 109518, eventyrskogen, 11, 13, 13).
-passes4(13959, 76345, terrassehusene_øvre, 12, 15, 15).
-passes4(13959, 76426, husby, 13, 16, 16).
-passes4(13959, 76286, fosslia_skole, 14, 18, 18).
-passes4(13959, 76415, stjørdalshallen, 15, 23, 23).
-passes4(13959, 110275, sigurd_jarls_veg, 16, 24, 24).
-passes4(13959, 77344, halsen_ungdomsskole, 17, 25, 25).
-passes4(13959, 77615, stjørdal_torg, 18, 26, 26).
-passes4(13959, 102047, stjørdal_stasjon, 19, 28, 28).
+passes4(14009, 79624, levanger_ferjekai, 2, 999, 0).
+passes4(14009, 77885, hokstad_ferjekai, 3, 35, 35).
 
-passes4(13960, 102047, stjørdal_stasjon, 2, 999, 0).
-passes4(13960, 77616, stjørdal_torg, 3, 2, 2).
-passes4(13960, 76409, sigurd_jarls_veg, 4, 4, 4).
-passes4(13960, 76414, stjørdalshallen, 5, 5, 5).
-passes4(13960, 77622, j_p_holans_gate, 6, 6, 6).
-passes4(13960, 76425, husby, 7, 7, 7).
-passes4(13960, 76345, terrassehusene_øvre, 8, 9, 9).
-passes4(13960, 109519, eventyrskogen, 9, 11, 11).
-passes4(13960, 109522, husbyåsen_snuplass, 10, 12, 12).
-passes4(13960, 109518, eventyrskogen, 11, 13, 13).
-passes4(13960, 76345, terrassehusene_øvre, 12, 15, 15).
-passes4(13960, 76426, husby, 13, 16, 16).
-passes4(13960, 76415, stjørdalshallen, 14, 18, 18).
-passes4(13960, 110275, sigurd_jarls_veg, 15, 19, 19).
-passes4(13960, 77344, halsen_ungdomsskole, 16, 20, 20).
-passes4(13960, 77615, stjørdal_torg, 17, 21, 21).
-passes4(13960, 102047, stjørdal_stasjon, 18, 23, 23).
+passes4(14044, 77885, hokstad_ferjekai, 2, 999, 0).
+passes4(14044, 79624, levanger_ferjekai, 3, 35, 35).
 
-passes4(14011, 79624, levanger_ferjekai, 2, 999, 0).
-passes4(14011, 77885, hokstad_ferjekai, 3, 35, 35).
+passes4(14089, 80029, skei_ferjekai, 2, 999, 0).
+passes4(14089, 104455, gutvik_ferjekai, 3, 20, 20).
 
-passes4(14046, 77885, hokstad_ferjekai, 2, 999, 0).
-passes4(14046, 79624, levanger_ferjekai, 3, 35, 35).
+passes4(14119, 104455, gutvik_ferjekai, 2, 999, 0).
+passes4(14119, 80029, skei_ferjekai, 3, 20, 20).
 
-passes4(14091, 80029, skei_ferjekai, 2, 999, 0).
-passes4(14091, 104455, gutvik_ferjekai, 3, 20, 20).
+passes4(14149, 79368, gjerdinga_ferjekai, 2, 999, 0).
+passes4(14149, 103509, eidshaug_ferjekai, 3, 10, 10).
 
-passes4(14121, 104455, gutvik_ferjekai, 2, 999, 0).
-passes4(14121, 80029, skei_ferjekai, 3, 20, 20).
+passes4(14162, 103509, eidshaug_ferjekai, 2, 999, 0).
+passes4(14162, 79368, gjerdinga_ferjekai, 3, 10, 10).
 
-passes4(14151, 79368, gjerdinga_ferjekai, 2, 999, 0).
-passes4(14151, 103509, eidshaug_ferjekai, 3, 10, 10).
+passes4(14181, 103511, hofles_ferjekai, 2, 999, 0).
+passes4(14181, 80502, lund_ferjekai, 3, 25, 25).
 
-passes4(14164, 103509, eidshaug_ferjekai, 2, 999, 0).
-passes4(14164, 79368, gjerdinga_ferjekai, 3, 10, 10).
+passes4(14196, 80502, lund_ferjekai, 2, 999, 0).
+passes4(14196, 103511, hofles_ferjekai, 3, 25, 25).
 
-passes4(14183, 103511, hofles_ferjekai, 2, 999, 0).
-passes4(14183, 80502, lund_ferjekai, 3, 25, 25).
+passes4(14215, 102477, geisnes_ferjekai, 2, 999, 0).
+passes4(14215, 103511, hofles_ferjekai, 3, 10, 10).
 
-passes4(14198, 80502, lund_ferjekai, 2, 999, 0).
-passes4(14198, 103511, hofles_ferjekai, 3, 25, 25).
+passes4(14216, 103511, hofles_ferjekai, 2, 999, 0).
+passes4(14216, 102477, geisnes_ferjekai, 3, 5, 5).
 
-passes4(14217, 102477, geisnes_ferjekai, 2, 999, 0).
-passes4(14217, 103511, hofles_ferjekai, 3, 10, 10).
+passes4(14307, 79771, borgan_ferjekai, 2, 999, 0).
+passes4(14307, 79775, ramstadlandet_ferjekai, 3, 25, 25).
 
-passes4(14218, 103511, hofles_ferjekai, 2, 999, 0).
-passes4(14218, 102477, geisnes_ferjekai, 3, 5, 5).
+passes4(14319, 79775, ramstadlandet_ferjekai, 2, 999, 0).
+passes4(14319, 79771, borgan_ferjekai, 3, 25, 25).
 
-passes4(14309, 79771, borgan_ferjekai, 2, 999, 0).
-passes4(14309, 79775, ramstadlandet_ferjekai, 3, 25, 25).
+passes4(14332, 75607, tillerterminalen_2, 2, 999, 0).
+passes4(14332, 73666, tanemskrysset, 3, 10, 10).
+passes4(14332, 106174, vassfjellet_vinterpark, 4, 20, 20).
 
-passes4(14321, 79775, ramstadlandet_ferjekai, 2, 999, 0).
-passes4(14321, 79771, borgan_ferjekai, 3, 25, 25).
+passes4(14342, 106174, vassfjellet_vinterpark, 2, 999, 0).
+passes4(14342, 73666, tanemskrysset, 3, 10, 10).
+passes4(14342, 75607, tillerterminalen_2, 4, 20, 20).
 
-passes4(14334, 75607, tillerterminalen_2, 2, 999, 0).
-passes4(14334, 73666, tanemskrysset, 3, 10, 10).
-passes4(14334, 106174, vassfjellet_vinterpark, 4, 20, 20).
+passes4(14352, 99491, namsos_hurtigbåtkai, 2, 999, 0).
+passes4(14352, 99483, jøa_hurtigbåtkai, 3, 40, 40).
+passes4(14352, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
+passes4(14352, 99485, rørvik_hurtigbåtkai, 5, 90, 90).
+passes4(14352, 79375, eidshaug_hurtigbåtkai, 6, 115, 115).
+passes4(14352, 79380, fjølvika_hurtigbåtkai, 7, 140, 140).
+passes4(14352, 99487, skei_hurtigbåtkai, 8, 155, 155).
+passes4(14352, 99490, gutvik_hurtigbåtkai, 9, 165, 165).
 
-passes4(14344, 106174, vassfjellet_vinterpark, 2, 999, 0).
-passes4(14344, 73666, tanemskrysset, 3, 10, 10).
-passes4(14344, 75607, tillerterminalen_2, 4, 20, 20).
+passes4(14353, 99491, namsos_hurtigbåtkai, 2, 999, 0).
+passes4(14353, 99483, jøa_hurtigbåtkai, 3, 35, 35).
+passes4(14353, 99486, abelvær_hurtigbåtkai, 4, 60, 60).
+passes4(14353, 99485, rørvik_hurtigbåtkai, 5, 85, 85).
+passes4(14353, 79375, eidshaug_hurtigbåtkai, 6, 105, 105).
+passes4(14353, 79380, fjølvika_hurtigbåtkai, 7, 125, 125).
+passes4(14353, 99487, skei_hurtigbåtkai, 8, 140, 140).
+passes4(14353, 99490, gutvik_hurtigbåtkai, 9, 150, 150).
 
 passes4(14354, 99491, namsos_hurtigbåtkai, 2, 999, 0).
-passes4(14354, 99483, jøa_hurtigbåtkai, 3, 40, 40).
-passes4(14354, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
-passes4(14354, 99485, rørvik_hurtigbåtkai, 5, 90, 90).
-passes4(14354, 79375, eidshaug_hurtigbåtkai, 6, 115, 115).
-passes4(14354, 79380, fjølvika_hurtigbåtkai, 7, 140, 140).
-passes4(14354, 99487, skei_hurtigbåtkai, 8, 155, 155).
-passes4(14354, 99490, gutvik_hurtigbåtkai, 9, 165, 165).
+passes4(14354, 99483, jøa_hurtigbåtkai, 3, 35, 35).
+passes4(14354, 99486, abelvær_hurtigbåtkai, 4, 60, 60).
+passes4(14354, 99485, rørvik_hurtigbåtkai, 5, 85, 85).
+passes4(14354, 79375, eidshaug_hurtigbåtkai, 6, 105, 105).
+passes4(14354, 79380, fjølvika_hurtigbåtkai, 7, 125, 125).
+passes4(14354, 99487, skei_hurtigbåtkai, 8, 140, 140).
+passes4(14354, 99490, gutvik_hurtigbåtkai, 9, 150, 150).
+passes4(14354, 79380, fjølvika_hurtigbåtkai, 10, 165, 165).
+passes4(14354, 79375, eidshaug_hurtigbåtkai, 11, 185, 185).
+passes4(14354, 99485, rørvik_hurtigbåtkai, 12, 205, 205).
+passes4(14354, 99486, abelvær_hurtigbåtkai, 13, 230, 230).
+passes4(14354, 99483, jøa_hurtigbåtkai, 14, 255, 255).
+passes4(14354, 99491, namsos_hurtigbåtkai, 15, 300, 300).
 
-passes4(14355, 99491, namsos_hurtigbåtkai, 2, 999, 0).
-passes4(14355, 99483, jøa_hurtigbåtkai, 3, 35, 35).
-passes4(14355, 99486, abelvær_hurtigbåtkai, 4, 60, 60).
-passes4(14355, 99485, rørvik_hurtigbåtkai, 5, 85, 85).
-passes4(14355, 79375, eidshaug_hurtigbåtkai, 6, 105, 105).
-passes4(14355, 79380, fjølvika_hurtigbåtkai, 7, 125, 125).
-passes4(14355, 99487, skei_hurtigbåtkai, 8, 140, 140).
-passes4(14355, 99490, gutvik_hurtigbåtkai, 9, 150, 150).
+passes4(14355, 99490, gutvik_hurtigbåtkai, 2, 999, 0).
+passes4(14355, 99487, skei_hurtigbåtkai, 3, 10, 10).
+passes4(14355, 79380, fjølvika_hurtigbåtkai, 4, 25, 25).
+passes4(14355, 79375, eidshaug_hurtigbåtkai, 5, 45, 45).
+passes4(14355, 99485, rørvik_hurtigbåtkai, 6, 65, 65).
+passes4(14355, 99486, abelvær_hurtigbåtkai, 7, 90, 90).
+passes4(14355, 99483, jøa_hurtigbåtkai, 8, 115, 115).
+passes4(14355, 99491, namsos_hurtigbåtkai, 9, 155, 155).
 
-passes4(14356, 99491, namsos_hurtigbåtkai, 2, 999, 0).
-passes4(14356, 99483, jøa_hurtigbåtkai, 3, 35, 35).
-passes4(14356, 99486, abelvær_hurtigbåtkai, 4, 60, 60).
-passes4(14356, 99485, rørvik_hurtigbåtkai, 5, 85, 85).
-passes4(14356, 79375, eidshaug_hurtigbåtkai, 6, 105, 105).
-passes4(14356, 79380, fjølvika_hurtigbåtkai, 7, 125, 125).
-passes4(14356, 99487, skei_hurtigbåtkai, 8, 140, 140).
-passes4(14356, 99490, gutvik_hurtigbåtkai, 9, 150, 150).
-passes4(14356, 79380, fjølvika_hurtigbåtkai, 10, 165, 165).
-passes4(14356, 79375, eidshaug_hurtigbåtkai, 11, 185, 185).
-passes4(14356, 99485, rørvik_hurtigbåtkai, 12, 205, 205).
-passes4(14356, 99486, abelvær_hurtigbåtkai, 13, 230, 230).
-passes4(14356, 99483, jøa_hurtigbåtkai, 14, 255, 255).
-passes4(14356, 99491, namsos_hurtigbåtkai, 15, 300, 300).
+passes4(14357, 99491, namsos_hurtigbåtkai, 2, 999, 0).
+passes4(14357, 99483, jøa_hurtigbåtkai, 3, 40, 40).
+passes4(14357, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
+passes4(14357, 99485, rørvik_hurtigbåtkai, 5, 90, 95).
+passes4(14357, 79380, fjølvika_hurtigbåtkai, 6, 145, 145).
+passes4(14357, 99487, skei_hurtigbåtkai, 7, 160, 160).
+passes4(14357, 99490, gutvik_hurtigbåtkai, 8, 170, 175).
+passes4(14357, 99487, skei_hurtigbåtkai, 9, 185, 185).
+passes4(14357, 79380, fjølvika_hurtigbåtkai, 10, 200, 200).
+passes4(14357, 99485, rørvik_hurtigbåtkai, 11, 250, 250).
 
-passes4(14357, 99490, gutvik_hurtigbåtkai, 2, 999, 0).
-passes4(14357, 99487, skei_hurtigbåtkai, 3, 10, 10).
-passes4(14357, 79380, fjølvika_hurtigbåtkai, 4, 25, 25).
-passes4(14357, 79375, eidshaug_hurtigbåtkai, 5, 45, 45).
-passes4(14357, 99485, rørvik_hurtigbåtkai, 6, 65, 65).
-passes4(14357, 99486, abelvær_hurtigbåtkai, 7, 90, 90).
-passes4(14357, 99483, jøa_hurtigbåtkai, 8, 115, 115).
-passes4(14357, 99491, namsos_hurtigbåtkai, 9, 155, 155).
+passes4(14358, 99491, namsos_hurtigbåtkai, 2, 999, 0).
+passes4(14358, 99483, jøa_hurtigbåtkai, 3, 40, 40).
+passes4(14358, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
+passes4(14358, 99485, rørvik_hurtigbåtkai, 5, 90, 90).
 
-passes4(14359, 99491, namsos_hurtigbåtkai, 2, 999, 0).
-passes4(14359, 99483, jøa_hurtigbåtkai, 3, 40, 40).
-passes4(14359, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
-passes4(14359, 99485, rørvik_hurtigbåtkai, 5, 90, 95).
-passes4(14359, 79380, fjølvika_hurtigbåtkai, 6, 145, 145).
-passes4(14359, 99487, skei_hurtigbåtkai, 7, 160, 160).
-passes4(14359, 99490, gutvik_hurtigbåtkai, 8, 170, 175).
-passes4(14359, 99487, skei_hurtigbåtkai, 9, 185, 185).
-passes4(14359, 79380, fjølvika_hurtigbåtkai, 10, 200, 200).
-passes4(14359, 99485, rørvik_hurtigbåtkai, 11, 250, 250).
+passes4(14359, 99485, rørvik_hurtigbåtkai, 2, 999, 0).
+passes4(14359, 99486, abelvær_hurtigbåtkai, 3, 25, 25).
+passes4(14359, 99483, jøa_hurtigbåtkai, 4, 50, 50).
+passes4(14359, 99491, namsos_hurtigbåtkai, 5, 90, 90).
 
 passes4(14360, 99491, namsos_hurtigbåtkai, 2, 999, 0).
 passes4(14360, 99483, jøa_hurtigbåtkai, 3, 40, 40).
 passes4(14360, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
-passes4(14360, 99485, rørvik_hurtigbåtkai, 5, 90, 90).
+passes4(14360, 99485, rørvik_hurtigbåtkai, 5, 90, 95).
+passes4(14360, 79375, eidshaug_hurtigbåtkai, 6, 120, 120).
+passes4(14360, 79380, fjølvika_hurtigbåtkai, 7, 145, 145).
+passes4(14360, 99487, skei_hurtigbåtkai, 8, 160, 160).
+passes4(14360, 99490, gutvik_hurtigbåtkai, 9, 170, 170).
 
 passes4(14361, 99485, rørvik_hurtigbåtkai, 2, 999, 0).
-passes4(14361, 99486, abelvær_hurtigbåtkai, 3, 25, 25).
-passes4(14361, 99483, jøa_hurtigbåtkai, 4, 50, 50).
-passes4(14361, 99491, namsos_hurtigbåtkai, 5, 90, 90).
+passes4(14361, 79375, eidshaug_hurtigbåtkai, 3, 20, 20).
+passes4(14361, 79380, fjølvika_hurtigbåtkai, 4, 40, 40).
+passes4(14361, 99490, gutvik_hurtigbåtkai, 5, 55, 60).
+passes4(14361, 99487, skei_hurtigbåtkai, 6, 70, 70).
+passes4(14361, 79380, fjølvika_hurtigbåtkai, 7, 85, 85).
+passes4(14361, 79375, eidshaug_hurtigbåtkai, 8, 105, 105).
+passes4(14361, 99485, rørvik_hurtigbåtkai, 9, 125, 125).
+passes4(14361, 99486, abelvær_hurtigbåtkai, 10, 150, 150).
+passes4(14361, 99483, jøa_hurtigbåtkai, 11, 180, 180).
+passes4(14361, 99491, namsos_hurtigbåtkai, 12, 220, 220).
 
-passes4(14362, 99491, namsos_hurtigbåtkai, 2, 999, 0).
-passes4(14362, 99483, jøa_hurtigbåtkai, 3, 40, 40).
-passes4(14362, 99486, abelvær_hurtigbåtkai, 4, 65, 65).
-passes4(14362, 99485, rørvik_hurtigbåtkai, 5, 90, 95).
-passes4(14362, 79375, eidshaug_hurtigbåtkai, 6, 120, 120).
-passes4(14362, 79380, fjølvika_hurtigbåtkai, 7, 145, 145).
-passes4(14362, 99487, skei_hurtigbåtkai, 8, 160, 160).
-passes4(14362, 99490, gutvik_hurtigbåtkai, 9, 170, 170).
-
-passes4(14363, 99485, rørvik_hurtigbåtkai, 2, 999, 0).
-passes4(14363, 79375, eidshaug_hurtigbåtkai, 3, 20, 20).
-passes4(14363, 79380, fjølvika_hurtigbåtkai, 4, 40, 40).
-passes4(14363, 99490, gutvik_hurtigbåtkai, 5, 55, 60).
-passes4(14363, 99487, skei_hurtigbåtkai, 6, 70, 70).
-passes4(14363, 79380, fjølvika_hurtigbåtkai, 7, 85, 85).
-passes4(14363, 79375, eidshaug_hurtigbåtkai, 8, 105, 105).
-passes4(14363, 99485, rørvik_hurtigbåtkai, 9, 125, 125).
-passes4(14363, 99486, abelvær_hurtigbåtkai, 10, 150, 150).
-passes4(14363, 99483, jøa_hurtigbåtkai, 11, 180, 180).
-passes4(14363, 99491, namsos_hurtigbåtkai, 12, 220, 220).
+passes4(14362, 99485, rørvik_hurtigbåtkai, 2, 999, 0).
+passes4(14362, 99487, skei_hurtigbåtkai, 3, 45, 45).
+passes4(14362, 99490, gutvik_hurtigbåtkai, 4, 55, 60).
+passes4(14362, 99487, skei_hurtigbåtkai, 5, 70, 70).
+passes4(14362, 99485, rørvik_hurtigbåtkai, 6, 115, 115).
 
 passes4(14364, 99485, rørvik_hurtigbåtkai, 2, 999, 0).
 passes4(14364, 99487, skei_hurtigbåtkai, 3, 45, 45).
-passes4(14364, 99490, gutvik_hurtigbåtkai, 4, 55, 60).
-passes4(14364, 99487, skei_hurtigbåtkai, 5, 70, 70).
-passes4(14364, 99485, rørvik_hurtigbåtkai, 6, 115, 115).
 
-passes4(14366, 99485, rørvik_hurtigbåtkai, 2, 999, 0).
-passes4(14366, 99487, skei_hurtigbåtkai, 3, 45, 45).
+passes4(14365, 99487, skei_hurtigbåtkai, 2, 999, 0).
+passes4(14365, 99485, rørvik_hurtigbåtkai, 3, 45, 45).
 
-passes4(14367, 99487, skei_hurtigbåtkai, 2, 999, 0).
-passes4(14367, 99485, rørvik_hurtigbåtkai, 3, 45, 45).
+passes4(14366, 103443, seierstad_ferjekai, 2, 999, 0).
+passes4(14366, 80930, ølhammeren_ferjekai, 3, 5, 5).
 
-passes4(14368, 103443, seierstad_ferjekai, 2, 999, 0).
-passes4(14368, 80930, ølhammeren_ferjekai, 3, 5, 5).
+passes4(14427, 80930, ølhammeren_ferjekai, 2, 999, 0).
+passes4(14427, 103443, seierstad_ferjekai, 3, 5, 5).
 
-passes4(14429, 80930, ølhammeren_ferjekai, 2, 999, 0).
-passes4(14429, 103443, seierstad_ferjekai, 3, 5, 5).
+passes4(14490, 104111, ila, 2, 999, 0).
+passes4(14490, 75007, bergsli_gate, 3, 1, 1).
+passes4(14490, 74339, nyveibakken, 4, 2, 2).
+passes4(14490, 75518, bygrensen, 5, 3, 3).
+passes4(14490, 74894, belvedere, 6, 4, 4).
+passes4(14490, 75321, breidablikk_2, 7, 5, 5).
+passes4(14490, 74090, nordre_hoem, 8, 6, 6).
+passes4(14490, 73561, søndre_hoem, 9, 7, 7).
+passes4(14490, 71447, rognheim, 10, 8, 8).
+passes4(14490, 73440, munkvoll_2, 11, 10, 10).
+passes4(14490, 75147, ferstad, 12, 11, 11).
+passes4(14490, 110141, ugla, 13, 12, 12).
+passes4(14490, 73098, kyvannet, 14, 13, 13).
+passes4(14490, 72109, vestmarka, 15, 14, 14).
+passes4(14490, 71254, herlofsonløypa, 16, 15, 15).
+passes4(14490, 73481, lian, 17, 16, 16).
 
-passes4(14492, 104111, ila, 2, 999, 0).
-passes4(14492, 75007, bergsli_gate, 3, 1, 1).
-passes4(14492, 74339, nyveibakken, 4, 2, 2).
-passes4(14492, 75518, bygrensen, 5, 3, 3).
-passes4(14492, 74894, belvedere, 6, 4, 4).
-passes4(14492, 75321, breidablikk_2, 7, 5, 5).
-passes4(14492, 74090, nordre_hoem, 8, 6, 6).
-passes4(14492, 73561, søndre_hoem, 9, 7, 7).
-passes4(14492, 71447, rognheim, 10, 8, 8).
-passes4(14492, 73440, munkvoll_2, 11, 10, 10).
-passes4(14492, 75147, ferstad, 12, 11, 11).
-passes4(14492, 110141, ugla, 13, 12, 12).
-passes4(14492, 73098, kyvannet, 14, 13, 13).
-passes4(14492, 72109, vestmarka, 15, 14, 14).
-passes4(14492, 71254, herlofsonløypa, 16, 15, 15).
-passes4(14492, 73481, lian, 17, 16, 16).
-
-passes4(14638, 73481, lian, 2, 999, 0).
-passes4(14638, 71253, herlofsonløypa, 3, 1, 1).
-passes4(14638, 72110, vestmarka, 4, 2, 2).
-passes4(14638, 73099, kyvannet, 5, 4, 4).
-passes4(14638, 71779, ugla, 6, 5, 5).
-passes4(14638, 75148, ferstad, 7, 6, 6).
-passes4(14638, 73442, munkvoll_1, 8, 8, 8).
-passes4(14638, 71448, rognheim, 9, 9, 9).
-passes4(14638, 73562, søndre_hoem, 10, 10, 10).
-passes4(14638, 74088, nordre_hoem, 11, 11, 11).
-passes4(14638, 75322, breidablikk_1, 12, 13, 13).
-passes4(14638, 74896, belvedere, 13, 14, 14).
-passes4(14638, 75517, bygrensen, 14, 15, 15).
-passes4(14638, 74338, nyveibakken, 15, 16, 16).
-passes4(14638, 75008, bergsli_gate, 16, 17, 17).
-passes4(14638, 104110, ila, 17, 17, 17).
+passes4(14636, 73481, lian, 2, 999, 0).
+passes4(14636, 71253, herlofsonløypa, 3, 1, 1).
+passes4(14636, 72110, vestmarka, 4, 2, 2).
+passes4(14636, 73099, kyvannet, 5, 4, 4).
+passes4(14636, 71779, ugla, 6, 5, 5).
+passes4(14636, 75148, ferstad, 7, 6, 6).
+passes4(14636, 73442, munkvoll_1, 8, 8, 8).
+passes4(14636, 71448, rognheim, 9, 9, 9).
+passes4(14636, 73562, søndre_hoem, 10, 10, 10).
+passes4(14636, 74088, nordre_hoem, 11, 11, 11).
+passes4(14636, 75322, breidablikk_1, 12, 13, 13).
+passes4(14636, 74896, belvedere, 13, 14, 14).
+passes4(14636, 75517, bygrensen, 14, 15, 15).
+passes4(14636, 74338, nyveibakken, 15, 16, 16).
+passes4(14636, 75008, bergsli_gate, 16, 17, 17).
+passes4(14636, 104110, ila, 17, 17, 17).
 
 passes4(1525, 72844, østmarkneset, 2, 999, 0).
 passes4(1525, 72849, østmarkveien, 3, 1, 1).
@@ -60473,86 +60473,86 @@ ntourstops(13324, 10).
 ntourstops(13328, 2).
 ntourstops(13339, 2).
 ntourstops(13350, 2).
-ntourstops(13382, 2).
-ntourstops(13430, 15).
-ntourstops(13431, 16).
-ntourstops(13432, 4).
-ntourstops(13433, 4).
+ntourstops(13381, 2).
+ntourstops(13428, 15).
+ntourstops(13429, 16).
+ntourstops(13430, 4).
+ntourstops(13431, 4).
+ntourstops(13432, 2).
 ntourstops(13434, 2).
-ntourstops(13436, 2).
-ntourstops(13438, 3).
-ntourstops(13439, 4).
-ntourstops(13440, 4).
-ntourstops(13443, 4).
-ntourstops(13444, 3).
-ntourstops(13445, 2).
-ntourstops(13447, 4).
-ntourstops(13448, 4).
-ntourstops(13449, 3).
-ntourstops(13450, 2).
-ntourstops(13457, 3).
-ntourstops(13463, 4).
-ntourstops(13466, 11).
-ntourstops(13470, 6).
-ntourstops(13473, 8).
-ntourstops(13474, 13).
-ntourstops(13477, 10).
-ntourstops(13482, 11).
-ntourstops(13495, 2).
-ntourstops(13529, 2).
+ntourstops(13436, 3).
+ntourstops(13437, 4).
+ntourstops(13438, 4).
+ntourstops(13441, 4).
+ntourstops(13442, 3).
+ntourstops(13443, 2).
+ntourstops(13445, 4).
+ntourstops(13446, 4).
+ntourstops(13447, 3).
+ntourstops(13448, 2).
+ntourstops(13455, 3).
+ntourstops(13461, 4).
+ntourstops(13464, 11).
+ntourstops(13468, 6).
+ntourstops(13471, 8).
+ntourstops(13472, 13).
+ntourstops(13475, 10).
+ntourstops(13480, 11).
+ntourstops(13493, 2).
+ntourstops(13527, 2).
 ntourstops(136, 48).
-ntourstops(13629, 2).
-ntourstops(13748, 2).
-ntourstops(13867, 31).
-ntourstops(13868, 16).
-ntourstops(13869, 16).
-ntourstops(13870, 30).
-ntourstops(13872, 29).
-ntourstops(13873, 17).
-ntourstops(13876, 14).
-ntourstops(13880, 15).
-ntourstops(13887, 29).
-ntourstops(13888, 28).
-ntourstops(13941, 9).
+ntourstops(13627, 2).
+ntourstops(13746, 2).
+ntourstops(13865, 31).
+ntourstops(13866, 16).
+ntourstops(13867, 16).
+ntourstops(13868, 30).
+ntourstops(13870, 29).
+ntourstops(13871, 17).
+ntourstops(13874, 14).
+ntourstops(13878, 15).
+ntourstops(13885, 29).
+ntourstops(13886, 28).
+ntourstops(13939, 9).
+ntourstops(13946, 11).
+ntourstops(13947, 20).
 ntourstops(13948, 11).
-ntourstops(13949, 20).
-ntourstops(13950, 11).
-ntourstops(13953, 10).
-ntourstops(13954, 9).
+ntourstops(13951, 10).
+ntourstops(13952, 9).
+ntourstops(13955, 18).
+ntourstops(13956, 13).
 ntourstops(13957, 18).
-ntourstops(13958, 13).
-ntourstops(13959, 18).
-ntourstops(13960, 17).
-ntourstops(14011, 2).
-ntourstops(14046, 2).
-ntourstops(14091, 2).
-ntourstops(14121, 2).
-ntourstops(14151, 2).
-ntourstops(14164, 2).
-ntourstops(14183, 2).
-ntourstops(14198, 2).
-ntourstops(14217, 2).
-ntourstops(14218, 2).
-ntourstops(14309, 2).
-ntourstops(14321, 2).
-ntourstops(14334, 3).
-ntourstops(14344, 3).
-ntourstops(14354, 8).
+ntourstops(13958, 17).
+ntourstops(14009, 2).
+ntourstops(14044, 2).
+ntourstops(14089, 2).
+ntourstops(14119, 2).
+ntourstops(14149, 2).
+ntourstops(14162, 2).
+ntourstops(14181, 2).
+ntourstops(14196, 2).
+ntourstops(14215, 2).
+ntourstops(14216, 2).
+ntourstops(14307, 2).
+ntourstops(14319, 2).
+ntourstops(14332, 3).
+ntourstops(14342, 3).
+ntourstops(14352, 8).
+ntourstops(14353, 8).
+ntourstops(14354, 14).
 ntourstops(14355, 8).
-ntourstops(14356, 14).
-ntourstops(14357, 8).
-ntourstops(14359, 10).
-ntourstops(14360, 4).
-ntourstops(14361, 4).
-ntourstops(14362, 8).
-ntourstops(14363, 11).
-ntourstops(14364, 5).
+ntourstops(14357, 10).
+ntourstops(14358, 4).
+ntourstops(14359, 4).
+ntourstops(14360, 8).
+ntourstops(14361, 11).
+ntourstops(14362, 5).
+ntourstops(14364, 2).
+ntourstops(14365, 2).
 ntourstops(14366, 2).
-ntourstops(14367, 2).
-ntourstops(14368, 2).
-ntourstops(14429, 2).
-ntourstops(14492, 16).
-ntourstops(14638, 16).
+ntourstops(14427, 2).
+ntourstops(14490, 16).
+ntourstops(14636, 16).
 ntourstops(1525, 31).
 ntourstops(1590, 31).
 ntourstops(1598, 31).
